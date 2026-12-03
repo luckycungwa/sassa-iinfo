@@ -323,6 +323,22 @@
     {
       "title": "Appeals Centre",
       "slug": "/appeals"
+    },
+    {
+      "title": "Cancelled — What It Means & How to Reinstate Your SASSA Grant",
+      "slug": "/status/cancelled"
+    },
+    {
+      "title": "Bank Verification Pending — What It Means & How to Resolve It",
+      "slug": "/status/bank-verification"
+    },
+    {
+      "title": "SASSA Grant Reviews in 2026: What a Review Notice Means",
+      "slug": "/news/sassa-grant-review-crackdown-2026"
+    },
+    {
+      "title": "Deceased Record on SASSA — What It Means and How to Fix It",
+      "slug": "/status/deceased-record"
     }
   ]
 }

@@ -464,7 +464,13 @@
     {
       "id": "appeals-p1",
       "type": "paragraph",
-      "text": "If your Older Person Grant application is declined, you have the right to appeal. Declined applications are reviewed by the Independent Tribunal for Social Assistance Appeals (ITSAA). For grants other than the SRD grant, you can also lodge your appeal through a SASSA office or in writing to the Ministry of Social Development."
+      "text": "If your Older Person Grant application is declined, you have the right to appeal. Declined applications are reviewed by the Independent Tribunal for Social Assistance Appeals (ITSAA). For grants other than the SRD grant, you can also lodge your appeal through a SASSA office or in writing to the Ministry of Social Development.",
+      "links": [
+        {
+          "text": "Independent Tribunal for Social Assistance Appeals",
+          "href": "/appeals/how-to-appeal"
+        }
+      ]
     },
     {
       "id": "appeals-steps",
@@ -839,6 +845,26 @@
     {
       "title": "Grant-in-Aid",
       "slug": "/grants/grant-in-aid"
+    },
+    {
+      "title": "SASSA Grant Amounts 2026 — Complete List of All Grant Values",
+      "slug": "/guides/sassa-grant-amounts"
+    },
+    {
+      "title": "SASSA Payment Methods — Bank Transfer, Cash Send, Post Office, and Mobile Pay Points",
+      "slug": "/banking/payment-methods"
+    },
+    {
+      "title": "Approved — What It Means & What Happens After SASSA Approval",
+      "slug": "/status/approved"
+    },
+    {
+      "title": "SASSA Payment Dates for December 2026 (Festive Season)",
+      "slug": "/payment-dates/2026-december"
+    },
+    {
+      "title": "Social Grant Increases Announced for 2026",
+      "slug": "/news/social-grant-increases-2026"
     }
   ]
 }

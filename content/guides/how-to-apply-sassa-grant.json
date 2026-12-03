@@ -435,6 +435,26 @@
     {
       "title": "How to Appeal a Declined Grant",
       "slug": "/appeals/how-to-appeal"
+    },
+    {
+      "title": "SASSA Reference Number: Where to Find It and How to Use It",
+      "slug": "/guides/sassa-reference-number"
+    },
+    {
+      "title": "SASSA Grant Application Form — Form 001",
+      "slug": "/downloads/sassa-application-form"
+    },
+    {
+      "title": "SASSA Grant Application Document Checklist — Everything to Bring",
+      "slug": "/downloads/sassa-grant-application-checklist"
+    },
+    {
+      "title": "Existing Grant — Why SASSA Blocked This Application",
+      "slug": "/status/existing-grant"
+    },
+    {
+      "title": "Application Complete — What It Means & What Happens Next",
+      "slug": "/status/application-complete"
     }
   ]
 }

@@ -175,6 +175,22 @@
     {
       "title": "Appeal Documents Checklist",
       "slug": "/appeals/appeal-documents"
+    },
+    {
+      "title": "SASSA Consent Form for Bank Payment — Direct Deposit Authorisation",
+      "slug": "/downloads/sassa-bank-change-form"
+    },
+    {
+      "title": "SASSA Unemployment Affidavit Template — Sworn Declaration of No Income",
+      "slug": "/downloads/unemployment-affidavit-template"
+    },
+    {
+      "title": "SASSA Government Gazette Notice Reference Guide",
+      "slug": "/downloads/sassa-government-notice-template"
+    },
+    {
+      "title": "SASSA Grant Application Form — Form 001",
+      "slug": "/downloads/sassa-application-form"
     }
   ]
 }

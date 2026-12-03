@@ -133,7 +133,13 @@
     {
       "id": "means-test-intro",
       "type": "paragraph",
-      "text": "One of the most confusing parts of the Child Support Grant application is the means test. Many caregivers are unsure whether informal income needs to be declared. The short answer: yes, most income counts. SASSA wants to know about every source of money coming into your household, even if it is irregular or paid in cash. Below is a breakdown of what is included and what is not."
+      "text": "One of the most confusing parts of the Child Support Grant application is the means test. Many caregivers are unsure whether informal income needs to be declared. The short answer: yes, most income counts. SASSA wants to know about every source of money coming into your household, even if it is irregular or paid in cash. Below is a breakdown of what is included and what is not.",
+      "links": [
+        {
+          "text": "means test",
+          "href": "/grants/child-support-grant/means-test-detail"
+        }
+      ]
     },
     {
       "id": "means-test-table",
@@ -897,6 +903,30 @@
     {
       "title": "Child Support Grant FAQ",
       "slug": "/faq"
+    },
+    {
+      "title": "Child Support Grant — Means Test Guide for Caregivers",
+      "slug": "/grants/child-support-grant/means-test-detail"
+    },
+    {
+      "title": "Child Support Grant Payment Dates 2026",
+      "slug": "/payment-dates/child-support-grant-payment-dates"
+    },
+    {
+      "title": "SASSA Grants for Caregivers — Grant-in-Aid, Child Support & More",
+      "slug": "/eligibility/i-am-a-caregiver"
+    },
+    {
+      "title": "Can Foster Parents Get SASSA Grants? Foster Child Grant Guide",
+      "slug": "/eligibility/i-am-a-foster-parent"
+    },
+    {
+      "title": "SASSA Required Documents Checklist",
+      "slug": "/guides/sassa-documents-checklist"
+    },
+    {
+      "title": "How to Appeal a SASSA Grant After Initial Decline",
+      "slug": "/appeals/appeal-after-decline"
     }
   ]
 }

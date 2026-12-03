@@ -2024,6 +2024,14 @@
         {
           "question": "Is the SRD grant taxable?",
           "answer": "No. SASSA social grants are exempt from income tax. You do not need to declare them on your tax return."
+        },
+        {
+          "question": "Is the SRD grant increasing to R700?",
+          "answer": "No increase to R700 has been announced. The grant remains R370 a month, and the February 2026 extension to 31 March 2027 kept that amount. Reports after the October 2026 Medium-Term Budget Policy Statement describe a further extension to March 2028, but not a higher amount. Treat any message promising R700, back pay or a 'new SRD amount' as unverified until SASSA or the Department of Social Development publishes it."
+        },
+        {
+          "question": "Someone applied for SRD using my ID number. What should I do?",
+          "answer": "Report it. Call the SASSA fraud hotline on 0800 60 10 11 and tell them your ID number is being used without your consent, then check your own SRD record on the official portal. Do not pay anyone who offers to 'clear' your name, and never share an OTP or PIN. If the fraudulent application produced a payment, SASSA's fraud process, not a private agent, is the route to correct it. Keep a reference number for your report."
         }
       ]
     },
@@ -2197,6 +2205,38 @@
     {
       "title": "SRD vs Other Grants",
       "slug": "/grants"
+    },
+    {
+      "title": "How to Check Your SRD R370 Grant Status — Complete Guide",
+      "slug": "/grants/srd-r370-grant/status-check"
+    },
+    {
+      "title": "SRD R370 Monthly Review — How Your Eligibility Is Checked Every Month",
+      "slug": "/grants/srd-r370-grant/monthly-review"
+    },
+    {
+      "title": "SRD R370 Grant Payment Methods — Bank Transfer vs Cash Send",
+      "slug": "/grants/srd-r370-grant/payment-methods"
+    },
+    {
+      "title": "How to Reconfirm Your SRD R370 Grant",
+      "slug": "/guides/reconfirm-srd-grant"
+    },
+    {
+      "title": "How to Appeal a SASSA Grant After Initial Decline",
+      "slug": "/appeals/appeal-after-decline"
+    },
+    {
+      "title": "SASSA Payment Dates for December 2026 (Festive Season)",
+      "slug": "/payment-dates/2026-december"
+    },
+    {
+      "title": "SRD R370 Extension: March 2028 Reports Explained",
+      "slug": "/news/srd-r370-grant-extended-to-2028"
+    },
+    {
+      "title": "SASSA Cash Send Guide — How to Collect Your Grant Without a Bank Account",
+      "slug": "/banking/cash-send-guide"
     }
   ]
 }

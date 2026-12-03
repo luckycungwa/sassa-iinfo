@@ -301,6 +301,10 @@
     {
       "title": "Payment Methods",
       "slug": "/banking/payment-methods"
+    },
+    {
+      "title": "Understanding the SASSA Means Test",
+      "slug": "/guides/understanding-means-test"
     }
   ]
 }

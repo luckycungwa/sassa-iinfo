@@ -144,6 +144,20 @@
       ]
     },
     {
+      "id": "faq-bank-verification-process",
+      "type": "faq",
+      "faqs": [
+        {
+          "question": "Does SASSA check all my bank accounts?",
+          "answer": "SASSA verifies the account you nominate for payment and assesses the financial information available to it when testing your income. The agency does not publish a list of every account it can see, and this site cannot check your records. What matters is that you declare your income and accounts truthfully: false information can trigger a fraud referral, and an account that does not match your ID will fail verification."
+        },
+        {
+          "question": "Can my grant be paid into someone else's bank account?",
+          "answer": "No. The account holder's name and ID number must match the beneficiary. If you do not have your own account, choose Cash Send and collect at a participating retailer, or open a basic account in your own name. Using another person's account usually fails verification and can delay payment."
+        }
+      ]
+    },
+    {
       "id": "related-pages-8jsg0e",
       "type": "link-grid",
       "links": [

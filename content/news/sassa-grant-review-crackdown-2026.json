@@ -60,6 +60,10 @@
         {
           "text": "means test",
           "href": "/guides/understanding-means-test"
+        },
+        {
+          "text": "permanent grant review",
+          "href": "/guides/sassa-suspense-restoration-guide"
         }
       ]
     },
@@ -250,6 +254,18 @@
     {
       "title": "Status Meanings",
       "slug": "/status"
+    },
+    {
+      "title": "SASSA Grant Suspended — Restoration Guide 2026",
+      "slug": "/guides/sassa-suspense-restoration-guide"
+    },
+    {
+      "title": "eLife Certification for SRD Grant: Complete Step-by-Step Guide",
+      "slug": "/news/elife-certification-guide-srd"
+    },
+    {
+      "title": "Bank Verification Pending — What It Means & How to Resolve It",
+      "slug": "/status/bank-verification"
     }
   ]
 }

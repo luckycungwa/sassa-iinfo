@@ -27,7 +27,7 @@ export interface PaymentMonth {
   description?: string;
 }
 
-export const PAYMENT_DATA_UPDATED = "12 November 2026";
+export const PAYMENT_DATA_UPDATED = "3 December 2026";
 
 export const paymentMonths: PaymentMonth[] = [
   {
@@ -260,9 +260,10 @@ export const paymentMonths: PaymentMonth[] = [
     month: 12,
     monthLabel: "December",
     label: "December 2026",
-    isCurrent: false,
-    isFuture: true,
-    status: "provisional",
+    isCurrent: true,
+    isFuture: false,
+    status: "confirmed",
+    confirmedOn: "2026-11-30",
     review: "7 Dec 2026",
     dates: {
       olderPersons: "2 Dec 2026",
@@ -270,8 +271,8 @@ export const paymentMonths: PaymentMonth[] = [
       children: "4 Dec 2026",
       srd: srdWindowLabel("2026-12"),
     },
-    notes: "Provisional — permanent grants follow the first-week pattern. SRD batches are expected from 23 December so money lands before Christmas. Confirm final dates with SASSA.",
-    description: "December is the holiday season. Permanent grants are expected in the first week: Older Persons 2 December, Disability 3 December, Children's 4 December. SRD R370 batches are expected from 23 December so beneficiaries have funds before Christmas. Expect longer queues at retail pay points and slower bank transfers between Christmas and New Year. Dates are provisional until SASSA confirms.",
+    notes: "Confirmed by SASSA's 30 November 2026 festive-season statement and the Department of Social Development's 2026/2027 schedule. Older Persons 2 Dec, Disability 3 Dec, Children 4 Dec, notified review cases 7 Dec. SASSA offices close 28 Dec 2026 to 4 Jan 2027; payments continue. January 2027 cycle: 5, 6 and 7 January, review cases 8 January. No December SRD batch dates had been announced as at 3 December 2026.",
+    description: "SASSA confirmed December 2026 permanent-grant dates: Older Persons on Wednesday 2 December, Disability on Thursday 3 December and Children's grants on Friday 4 December, with Monday 7 December reserved for beneficiaries notified about a grant review or verification. SASSA offices close nationwide from 28 December 2026 to 4 January 2027, but the agency says payments continue on schedule. The January 2027 cycle starts with Older Persons on Tuesday 5 January, Disability on Wednesday 6 January, Children's grants on Thursday 7 January and review cases on Friday 8 January. December SRD R370 batch dates had not been announced as at 3 December 2026.",
   },
 ];
 

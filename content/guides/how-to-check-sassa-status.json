@@ -269,6 +269,22 @@
     {
       "title": "SRD R370 status meanings",
       "slug": "/grants/srd-r370-grant/status-check"
+    },
+    {
+      "title": "How to Check Your SASSA Balance (and Why There Is No SASSA Balance Code)",
+      "slug": "/guides/check-sassa-balance"
+    },
+    {
+      "title": "How to Check Your SASSA Appeal Status — Track Your ITSAA Appeal",
+      "slug": "/appeals/appeal-status-check"
+    },
+    {
+      "title": "Cancelled — What It Means & How to Reinstate Your SASSA Grant",
+      "slug": "/status/cancelled"
+    },
+    {
+      "title": "SASSA Reference Number: Where to Find It and How to Use It",
+      "slug": "/guides/sassa-reference-number"
     }
   ]
 }

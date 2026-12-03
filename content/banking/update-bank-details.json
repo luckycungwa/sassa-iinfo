@@ -134,6 +134,10 @@
         {
           "question": "Will changing my bank details affect my current month's payment?",
           "answer": "If you change your details after the 20th of the month, the change will apply from the following month. Do not change details while a payment is processing."
+        },
+        {
+          "question": "Can I switch my SASSA grant payment to FNB?",
+          "answer": "Yes, provided the FNB account is in your own name and the ID number matches your SASSA record. Submit the change through the channel SASSA specifies for your grant, wait for bank verification to pass, and confirm the change before the cut-off for the next payment cycle. Keep your old account open until the first payment lands in the new one."
         }
       ]
     }

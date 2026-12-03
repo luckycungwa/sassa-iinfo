@@ -12,7 +12,8 @@
     "dates:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-dates.mjs --check",
     "article:new": "node scripts/new-article.mjs",
     "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.mjs",
-    "freshness": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/freshness.mjs"
+    "freshness": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/freshness.mjs",
+    "audit:links": "node scripts/internal-link-audit.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

@@ -70,7 +70,13 @@
     {
       "id": "intro",
       "type": "paragraph",
-      "text": "The SASSA Disability Grant provides a monthly income for people whose disability stops them from working or supporting themselves. It is not the same as a temporary illness or injury benefit, and it is separate from the Social Relief of Distress (SRD) grant. SASSA needs proof that your disability is permanent or severe enough to keep you from earning an income. In 2026 the grant pays R2,400 per month. The money is meant to help with daily living costs when you cannot earn because of your disability."
+      "text": "The SASSA Disability Grant provides a monthly income for people whose disability stops them from working or supporting themselves. It is not the same as a temporary illness or injury benefit, and it is separate from the Social Relief of Distress (SRD) grant. SASSA needs proof that your disability is permanent or severe enough to keep you from earning an income. In 2026 the grant pays R2,400 per month. The money is meant to help with daily living costs when you cannot earn because of your disability.",
+      "links": [
+        {
+          "text": "Social Relief of Distress (SRD) grant",
+          "href": "/grants/srd-r370-grant"
+        }
+      ]
     },
     {
       "id": "eligibility-h",
@@ -169,7 +175,13 @@
     {
       "id": "medical-intro",
       "type": "paragraph",
-      "text": "The medical assessment is the make-or-break step for your disability grant. This is where the SASSA doctor (often called the District Surgeon or a contracted government doctor) examines you and decides whether your disability is severe enough. Unlike a visit to your own GP, this assessment follows a strict checklist and the doctor's findings must match specific criteria. SASSA books the assessment for you once you submit your application with the medical report form."
+      "text": "The medical assessment is the make-or-break step for your disability grant. This is where the SASSA doctor (often called the District Surgeon or a contracted government doctor) examines you and decides whether your disability is severe enough. Unlike a visit to your own GP, this assessment follows a strict checklist and the doctor's findings must match specific criteria. SASSA books the assessment for you once you submit your application with the medical report form.",
+      "links": [
+        {
+          "text": "medical assessment",
+          "href": "/grants/disability-grant/medical-assessment"
+        }
+      ]
     },
     {
       "id": "medical-steps",
@@ -773,7 +785,7 @@
     {
       "id": "other-support-p1",
       "type": "paragraph",
-      "text": "Beyond the grant本身, ask your SASSA office or a social worker about other support you may qualify for, such as transport help to medical appointments, disability-friendly home modifications through relevant government programmes, and referrals to rehabilitation services. The disability grant is one part of a wider set of services, and a social worker can point you to what fits your situation so you are not relying on the monthly payment alone."
+      "text": "Beyond the grant itself, ask your SASSA office or a social worker about other support you may qualify for, such as transport help to medical appointments, disability-friendly home modifications through relevant government programmes, and referrals to rehabilitation services. The disability grant is one part of a wider set of services, and a social worker can point you to what fits your situation so you are not relying on the monthly payment alone."
     },
     {
       "id": "faq-h",
@@ -852,6 +864,10 @@
         {
           "question": "Can I apply online for the disability grant?",
           "answer": "The application is made at a SASSA office, where SASSA also books your medical assessment. You can check information and some services on the official SASSA services portal, but the disability grant itself is applied for in person with the required documents and medical report."
+        },
+        {
+          "question": "What is the referral form for the disability medical assessment?",
+          "answer": "The assessment starts with the medical report form that SASSA issues with your application, often called Form A. Your treating doctor completes it, recording your diagnosis, treatment and how your condition limits daily activity. Bring specialist letters, hospital records and test results as supporting evidence. A SASSA doctor or District Surgeon then reviews the report and examines you. If your doctor cannot complete the form, a clinic doctor can, but the form must still describe your condition fully."
         }
       ]
     }
@@ -880,6 +896,34 @@
     {
       "title": "Appeals",
       "slug": "/appeals"
+    },
+    {
+      "title": "How to Appeal a Declined SASSA Grant Application",
+      "slug": "/appeals/how-to-appeal"
+    },
+    {
+      "title": "Understanding the SASSA Means Test",
+      "slug": "/guides/understanding-means-test"
+    },
+    {
+      "title": "SASSA Grant Suspended — Restoration Guide 2026",
+      "slug": "/guides/sassa-suspense-restoration-guide"
+    },
+    {
+      "title": "Declined — What It Means & How to Appeal a SASSA Grant Decline",
+      "slug": "/status/declined"
+    },
+    {
+      "title": "SASSA Payment Not Reflecting — Complete Escalation Guide",
+      "slug": "/banking/payment-not-reflecting"
+    },
+    {
+      "title": "SASSA Payment Dates for December 2026 (Festive Season)",
+      "slug": "/payment-dates/2026-december"
+    },
+    {
+      "title": "SASSA Required Documents Checklist",
+      "slug": "/guides/sassa-documents-checklist"
     }
   ]
 }
