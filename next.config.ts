@@ -4,12 +4,12 @@ const configuredAppUrl = process.env.APP_URL?.trim();
 
 if (
   process.env.NODE_ENV === 'production' &&
-  (!configuredAppUrl || /localhost|127\.0\.0\.1/.test(configuredAppUrl))
+  (!configuredAppUrl || /localhost|127\\.0\\.0\\.1/.test(configuredAppUrl))
 ) {
   console.warn(
-    '\n[config] APP_URL is missing or points at localhost in a production build.\n' +
-      '         Canonicals, sitemap.xml, robots.txt and JSON-LD will use the fallback domain.\n' +
-      '         Set APP_URL to the live domain (e.g. https://example.co.za) before deploying.\n',
+    '\\n[config] APP_URL is missing or points at localhost in a production build.\\n' +
+      '         Canonicals, sitemap.xml, robots.txt and JSON-LD will use the fallback domain.\\n' +
+      '         Set APP_URL to the live domain (e.g. https://example.co.za) before deploying.\\n',
   );
 }
 
@@ -32,16 +32,12 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: false,
   },
-  output: 'standalone',
+  // Do not set output: 'standalone' here. OpenNext generates its own Worker
+  // bundle from the standard Next.js build output.
   transpilePackages: ['motion'],
   poweredByHeader: false,
   async redirects() {
     return [
-      // Domain migration: legacy hosts permanently redirect to the canonical origin.
-      // These rules take effect once the legacy domains are attached to this project.
-      // www.sassagranthub.co.za is the canonical host and the apex 308-redirects
-      // to it at the edge, so neither host belongs in this list. An app-level
-      // apex or www rule fights the edge redirect and produces an infinite loop.
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'sassagranttguide.vercel.app' }],
