@@ -74,19 +74,19 @@
     {
       "id": "date-table",
       "type": "table",
-      "caption": "SASSA December 2026 grant payment dates checked on 3 December 2026",
+      "caption": "SASSA payment dates for December 2026, confirmed on 30 November 2026",
       "headers": [
         "Grant type",
-        "Expected date",
+        "Payment date",
         "Day",
         "Status"
       ],
       "rows": [
         [
-          "Older Persons Grant",
+          "Older Persons Grant (Pension)",
           "2 December 2026",
           "Wednesday",
-          "Confirmed"
+          "Paid"
         ],
         [
           "Disability Grant",
@@ -95,7 +95,7 @@
           "Confirmed"
         ],
         [
-          "Children’s Grants (Child Support, Foster Care and Care Dependency)",
+          "Children's Grants (CSG, Foster Care, CDG)",
           "4 December 2026",
           "Friday",
           "Confirmed"
@@ -104,13 +104,13 @@
           "Review and verification cases",
           "7 December 2026",
           "Monday",
-          "Fourth-day arrangement — notified beneficiaries only"
+          "Confirmed — notified beneficiaries"
         ],
         [
           "Social Relief of Distress (SRD R370)",
-          "Not announced as at 3 December",
-          "—",
-          "Check the official SRD portal; no batch date published in sources checked"
+          "Not announced",
+          "Check SRD portal",
+          "Not announced — check the SRD portal"
         ]
       ]
     },
@@ -346,6 +346,10 @@
     {
       "title": "Payment Processing Status",
       "slug": "/status/payment-processing"
+    },
+    {
+      "title": "SRD R370 Extension: March 2028 Reports Explained",
+      "slug": "/news/srd-r370-grant-extended-to-2028"
     }
   ]
 }

@@ -55,7 +55,8 @@ function grantStatus(month, parts, { review = false, early = false } = {}) {
   return review ? "Confirmed — notified beneficiaries" : "Confirmed";
 }
 
-function srdStatus(month, window) {
+function srdStatus(month, window, srdWindow) {
+  if (srdWindow?.unconfirmed) return "Not announced — check the SRD portal";
   if (month.status === "provisional") return "Provisional — confirm in SRD portal";
   if (!window) return "Expected — check your SRD status";
   if (hasPassed(window.end)) return "Paid — batches complete";
@@ -107,7 +108,8 @@ export function monthPageTable(month) {
     rows.push([LABELS.review, formatDateParts(review), weekdayName(review), grantStatus(month, review, { review: true })]);
   }
 
-  rows.push([LABELS.srd, formatRange(month.dates.srd), getSrdWindow(month.id)?.dayLabel ?? DEFAULT_SRD_DAY_LABEL, srdStatus(month, srd)]);
+  const srdWindow = getSrdWindow(month.id);
+  rows.push([LABELS.srd, formatRange(month.dates.srd), srdWindow?.dayLabel ?? DEFAULT_SRD_DAY_LABEL, srdStatus(month, srd, srdWindow)]);
 
   return {
     caption: caption(month),

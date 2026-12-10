@@ -18,6 +18,8 @@ export interface SrdWindow {
   dayLabel?: string;
   /** Exact display label when SASSA confirms named days instead of a range. */
   display?: string;
+  /** True when SASSA has not yet announced the batch dates for this month. */
+  unconfirmed?: boolean;
 }
 
 export const SRD_AMOUNT = "R370";
@@ -38,7 +40,9 @@ export const srdWindows: SrdWindow[] = [
   { monthId: "2026-10", start: "2026-10-24", end: "2026-10-31" },
   // SASSA confirmed two named payment days for November 2026 (11 Nov 2026 statement).
   { monthId: "2026-11", start: "2026-11-23", end: "2026-11-25", display: "23 & 25 Nov 2026" },
-  { monthId: "2026-12", start: "2026-12-23", end: "2026-12-31", dayLabel: "Festive batches" },
+  // No December 2026 SRD batch dates had been announced as at 3 Dec 2026;
+  // keep the expected month-end window but label it as unannounced.
+  { monthId: "2026-12", start: "2026-12-23", end: "2026-12-31", dayLabel: "Check SRD portal", display: "Not announced", unconfirmed: true },
 ];
 
 const windowsById = new Map(srdWindows.map((w) => [w.monthId, w]));
