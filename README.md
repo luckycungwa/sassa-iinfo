@@ -10,6 +10,7 @@ An independent information site about South African Social Security Agency (SASS
 - TypeScript
 - Tailwind CSS 4
 - Content stored as validated JSON in `content/`
+- Cloudflare Workers deployment through the OpenNext adapter
 
 ## Local development
 
@@ -30,17 +31,49 @@ Open `http://localhost:3000`.
 | `NEXT_PUBLIC_GA_ID` | Optional | Google Analytics 4 measurement ID (`G-...`). |
 | `NEXT_PUBLIC_ADSENSE_ID` | Optional | AdSense publisher ID (`ca-pub-...`). Leave blank until approval. |
 
-Never commit `.env.local` or production credentials.
+Never commit `.env.local`, `.dev.vars` or production credentials.
 
 ## Build and verification
 
 ```bash
 npm run validate:content   # validates every JSON content file
-npm run build              # production build; also runs validation
-npm start                  # serve the production build
+npm run build              # standard Next.js production build
+npm start                  # serve the standard Next.js production build
 ```
 
 `npm run build` must pass before deploying. The build fails on invalid content, TypeScript errors and lint errors.
+
+## Cloudflare Workers deployment
+
+This repository uses `@opennextjs/cloudflare`. Do not use `next export` or run `wrangler deploy` before the OpenNext build. Keep Next.js `output: "standalone"` enabled: OpenNext uses the standalone build output as its Worker input. The adapter converts the standalone Next.js build and generates `.open-next/worker.js` and `.open-next/assets`, which are configured in `wrangler.jsonc`.
+
+Run a local Workers-runtime preview before deploying:
+
+```bash
+npm run cf:preview
+```
+
+Deploy from a machine or CI runner authenticated with Cloudflare:
+
+```bash
+npx wrangler login
+npm run cf:deploy
+```
+
+The scripts install the OpenNext adapter and Wrangler without changing the project's declared dependencies or lockfile, then build and deploy the Worker. The deploy command uses Wrangler's `--keep-vars` option so dashboard-managed variables are retained.
+
+For Cloudflare Workers Builds, connect this repository and configure:
+
+- Root directory: `/`
+- Production branch: `main`
+- Install command: `npm ci`
+- Build command: leave blank
+- Deploy command: `npm run cf:deploy`
+- Non-production branch deploy command: `npm run cf:deploy`
+
+Set the production build variable `APP_URL=https://www.sassagranthub.co.za`. Add any optional analytics, Search Console or AdSense variables only when they are actually used. Configure secrets and variables in the Cloudflare dashboard; do not commit them.
+
+The Worker name is `sassa-grant-hub`. The production custom domain should be attached to that Worker only after the preview has passed route, redirect, sitemap, robots and canonical checks. Keep the existing production host serving traffic until the Cloudflare cutover is deliberately approved.
 
 ## Content and dates
 
@@ -50,17 +83,20 @@ npm start                  # serve the production build
 - `npm run freshness` reports stale content.
 - Do not invent dates, amounts, authors or official statements. Cite SASSA or government sources and record the last-checked date.
 
-## Deployment
+## Domain and SEO safeguards
 
-1. Push the repository to GitHub and import it into Vercel (or another Next.js host).
-2. Add `sassagranthub.co.za` and `www.sassagranthub.co.za` to the project.
-3. Point DNS at the host. Make `www` the primary domain; the apex redirects to it.
-4. Set `APP_URL=https://www.sassagranthub.co.za` in the production environment.
-5. Deploy and confirm that `/robots.txt` and `/sitemap.xml` use the production domain.
-6. In Search Console, verify the domain, submit `https://www.sassagranthub.co.za/sitemap.xml`, and inspect the homepage, `/status`, `/payment-dates` and `/payment-dates/2026-november`.
-7. Add AdSense only after the account is approved. Do not create a placeholder `ads.txt` or publish a publisher ID that does not exist.
+The canonical origin is `https://www.sassagranthub.co.za`. Keep `APP_URL` set to that exact origin so canonicals, `sitemap.xml`, `robots.txt`, Open Graph and JSON-LD continue to use the www host. Preserve all existing route paths and redirects during hosting migration.
 
-See `MIGRATION.md` for the domain cutover and redirect checklist.
+Before switching DNS or attaching the production custom domain, verify the Cloudflare preview:
+
+1. Homepage and representative grant, guide, status and payment pages return successfully.
+2. Existing redirects preserve their destination paths and do not loop.
+3. `/robots.txt` is crawlable and `/sitemap.xml` contains only canonical www URLs.
+4. Page HTML has the expected canonical, title, description and structured data.
+5. Static assets, fonts, client-side interactions and any route handlers work.
+6. No unexpected 404s, 500s or missing content appear in Worker logs.
+
+See `MIGRATION.md` for the domain cutover and redirect checklist. Do not change DNS, Search Console verification, sitemap URLs or robots directives as part of the adapter setup.
 
 ## Editorial rules
 

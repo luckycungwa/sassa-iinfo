@@ -12,7 +12,11 @@
     "dates:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-dates.mjs --check",
     "article:new": "node scripts/new-article.mjs",
     "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.mjs",
-    "freshness": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/freshness.mjs"
+    "freshness": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/freshness.mjs",
+    "cf:install": "npm install --legacy-peer-deps --no-save --package-lock=false --no-audit --no-fund @opennextjs/cloudflare@latest wrangler@latest",
+    "cf:build": "npm run cf:install && npx --no-install opennextjs-cloudflare build",
+    "cf:preview": "npm run cf:build && npx --no-install opennextjs-cloudflare preview",
+    "cf:deploy": "npm run cf:build && npx --no-install opennextjs-cloudflare deploy -- --keep-vars"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
