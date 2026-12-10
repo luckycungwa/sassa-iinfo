@@ -40,9 +40,8 @@ export const srdWindows: SrdWindow[] = [
   { monthId: "2026-10", start: "2026-10-24", end: "2026-10-31" },
   // SASSA confirmed two named payment days for November 2026 (11 Nov 2026 statement).
   { monthId: "2026-11", start: "2026-11-23", end: "2026-11-25", display: "23 & 25 Nov 2026" },
-  // No December 2026 SRD batch dates had been announced as at 3 Dec 2026;
-  // keep the expected month-end window but label it as unannounced.
-  { monthId: "2026-12", start: "2026-12-23", end: "2026-12-31", dayLabel: "Check SRD portal", display: "Not announced", unconfirmed: true },
+  // SASSA scheduled the December 2026 SRD R370 batches for 21-23 December.
+  { monthId: "2026-12", start: "2026-12-21", end: "2026-12-23", dayLabel: "21-23 Dec", display: "21-23 Dec 2026" },
 ];
 
 const windowsById = new Map(srdWindows.map((w) => [w.monthId, w]));

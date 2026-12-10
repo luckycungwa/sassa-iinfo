@@ -4,8 +4,8 @@
   "classification": "how-to-guide",
   "title": "How to Check Your SASSA Grant Status",
   "description": "Multiple ways to check your SASSA grant application or payment status online, via WhatsApp, USSD code, or at a SASSA office.",
-  "lastUpdated": "2026-08-25",
-  "version": "1.1.0",
+  "lastUpdated": "2026-12-10",
+  "version": "1.2.0",
   "status": "published",
   "author": {
     "name": "SASSA Grant Hub Editorial Team",
@@ -32,8 +32,8 @@
       "type": "hero",
       "title": "How to Check Your SASSA Grant Status",
       "description": "There are multiple ways to check your SASSA grant status — online via the SRD portal, through the WhatsApp line, by USSD code, or in person at a SASSA office. Find the method that works best for you.",
-      "readingTime": "6 min read",
-      "lastUpdated": "2026-08-25",
+      "readingTime": "7 min read",
+      "lastUpdated": "2026-12-10",
       "cta": {
         "label": "Register on SRD Portal",
         "href": "/banking/how-to-register-for-srd-portal"
@@ -53,6 +53,13 @@
       "id": "intro",
       "type": "paragraph",
       "text": "You can check your SASSA grant application or payment status using any of these methods. Pick whichever one fits you best — they all show the same information, so there is no right or wrong answer. The SRD online portal is the fastest and gives you the most detail, but if you have trouble with data or apps, the WhatsApp line or USSD code works just as well."
+    },
+    {
+      "id": "dec-2026-note",
+      "type": "callout",
+      "intent": "info",
+      "title": "Status checks in December 2026",
+      "text": "Permanent grants were paid on 2, 3 and 4 December 2026. SRD R370 batches run from 21 to 23 December 2026. Check your status on the official portal before you travel to a pay point, and never pay an unofficial site for a status check."
     },
     {
       "id": "why-check",

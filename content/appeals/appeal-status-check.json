@@ -4,8 +4,8 @@
   "classification": "appeal-guide",
   "title": "How to Check Your SASSA Appeal Status — Track Your ITSAA Appeal",
   "description": "Step-by-step guide to checking your SASSA appeal status online. How to track your ITSAA appeal using your reference number, ID, and phone number.",
-  "lastUpdated": "2026-08-25",
-  "version": "1.0.0",
+  "lastUpdated": "2026-12-10",
+  "version": "1.1.0",
   "status": "published",
   "author": {
     "name": "SASSA Grant Hub Editorial Team",
@@ -13,14 +13,16 @@
     "verified": true
   },
   "seo": {
-    "metaTitle": "Check Your SASSA Appeal Status",
-    "metaDescription": "Learn how to track an ITSAA appeal online, which details you need and where to check for an updated decision.",
+    "metaTitle": "SASSA Appeal Status Check: Track Your Appeal Online",
+    "metaDescription": "SASSA appeal status check: track your ITSAA appeal online with your ID and reference number, see what each outcome means, and learn how long a decision takes.",
     "keywords": [
+      "appeal status check",
+      "sassa appeal status check",
+      "srd appeal status check",
       "check SASSA appeal status",
       "SASSA appeal tracking",
       "ITSAA appeal check",
-      "SASSA appeal reference number",
-      "SASSA appeal progress"
+      "SASSA appeal reference number"
     ]
   },
   "contentBlocks": [
@@ -30,7 +32,7 @@
       "title": "How to Check Your SASSA Appeal Status",
       "description": "Track your SASSA appeal progress online using your ID number, phone number, and Appeal Reference Number. This guide shows you exactly how to check your ITSAA appeal status and understand what each status means.",
       "readingTime": "5 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-10",
       "cta": {
         "text": "Check Your Appeal Status",
         "href": "https://srd.dsd.gov.za"
@@ -61,6 +63,13 @@
       "id": "who",
       "type": "paragraph",
       "text": "Weeks passing with no update is the most anxious part of appealing, and it is also completely normal — the tribunal can take up to 90 days. The good news is that your appeal is almost never lost in the system. This guide walks you through checking the status yourself, so you never have to wait on hold or rely on rumours about how your appeal is progressing."
+    },
+    {
+      "id": "dec-2026-note",
+      "type": "callout",
+      "intent": "info",
+      "title": "Appeal status in December 2026",
+      "text": "An appeal does not change a payment that is already in a December batch. SRD R370 batches for December 2026 run from 21 to 23 December. If your appeal is still open, keep checking the appeal portal and your SRD status. A decision can take up to 90 days, so a quiet portal is normal and does not mean your appeal was lost."
     },
     {
       "id": "steps-h",

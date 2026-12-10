@@ -4,12 +4,12 @@
   "classification": "news-article",
   "title": "SRD R370 Extension: March 2028 Reports Explained",
   "description": "Reports after the October 2026 MTBPS point to a further SRD extension to March 2028. See what is confirmed, what is reported and what still awaits formal implementation.",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-12-10",
   "publishedAt": "2026-08-22",
   "topics": [
     "Policy & amounts"
   ],
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "published",
   "author": {
     "name": "Lucky Cungwa",
@@ -35,7 +35,14 @@
       "title": "SRD R370 Extension: March 2028 Reports Explained",
       "description": "Reports after the October 2026 MTBPS point to a further SRD extension to March 2028. See what is confirmed, what is reported and what still awaits formal implementation.",
       "readingTime": "6 min read",
-      "lastUpdated": "2026-11-13"
+      "lastUpdated": "2026-12-10"
+    },
+    {
+      "id": "dec-payment-update",
+      "type": "callout",
+      "intent": "info",
+      "title": "Update, 10 December 2026: SRD payment dates for December",
+      "text": "The December 2026 SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026. The extension reports do not change your monthly assessment: check the official portal for your December status and pay date. The R370 amount stays the same. Do not pay anyone to release a payment or to speed up an extension decision."
     },
     {
       "id": "h1",
@@ -126,8 +133,8 @@
           "description": "Your status for the following month's payment is updated on the SRD portal. You can check by logging in at srd.sassa.gov.za."
         },
         {
-          "title": "Payment processing (23rd-31st)",
-          "description": "If approved, your payment is processed. SRD payments are typically made between the 23rd and the last day of the month."
+          "title": "Payment processing",
+          "description": "If approved, your payment is processed. The December 2026 batches run from 21 to 23 December. Pay dates move each month, so check the current month's window instead of a fixed day."
         }
       ]
     },

@@ -4,8 +4,8 @@
   "classification": "grant-detail",
   "title": "Social Relief of Distress (SRD R370) Grant — Complete Guide",
   "description": "Complete guide to the SASSA SRD R370 Grant (formerly R350): eligibility, how to apply online or via WhatsApp, payment dates, status checks, appeals, and everything beneficiaries need to know.",
-  "lastUpdated": "2026-11-13",
-  "version": "2.1.0",
+  "lastUpdated": "2026-12-10",
+  "version": "2.2.0",
   "readingTime": "10 min read",
   "status": "published",
   "author": {
@@ -24,6 +24,8 @@
       "social relief of distress",
       "SASSA COVID grant",
       "SRD application",
+      "srd payment dates",
+      "srd status check",
       "SASSA grant for unemployed"
     ]
   },
@@ -64,7 +66,7 @@
       "title": "Social Relief of Distress (SRD R370) Grant",
       "description": "Complete guide to the SASSA SRD R370 Grant (formerly R350): eligibility, how to apply online or via WhatsApp, payment dates, status checks, appeals, and everything beneficiaries need to know.",
       "readingTime": "10 min read",
-      "lastUpdated": "2026-11-13",
+      "lastUpdated": "2026-12-10",
       "cta": {
         "label": "Check Your Status",
         "href": "/grants/srd-r370-grant/status-check"
@@ -73,6 +75,23 @@
         "label": "How to Apply",
         "href": "#how-to-apply-for-the-srd-r370-grant"
       }
+    },
+    {
+      "id": "dec-2026-callout",
+      "type": "callout",
+      "intent": "info",
+      "title": "SRD payment dates for December 2026",
+      "text": "The December 2026 SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026. The grant stays at R370 for the month. Check your status on the official portal to see your own pay date, and read our SRD status check guide if your status looks wrong.",
+      "links": [
+        {
+          "text": "SRD status check guide",
+          "href": "/grants/srd-r370-grant/status-check"
+        },
+        {
+          "text": "December payment dates",
+          "href": "/payment-dates/2026-december"
+        }
+      ]
     },
     {
       "id": "summary",

@@ -2,10 +2,10 @@
   "id": "srd-status-check",
   "slug": "/grants/srd-r370-grant/status-check",
   "classification": "how-to-guide",
-  "title": "How to Check Your SRD R370 Grant Status — Complete Guide",
-  "description": "SRD R370 grant status meanings explained: what each SASSA status means for your SRD grant, monthly re-evaluation, and what to do when your status changes.",
-  "lastUpdated": "2026-08-25",
-  "version": "1.0.0",
+  "title": "SRD Status Check: How to Check Your SRD R370 Grant Status",
+  "description": "SRD status check guide for December 2026: check your SRD R370 status with your ID number, read each SASSA status, and see the 21-23 December payment dates.",
+  "lastUpdated": "2026-12-10",
+  "version": "1.1.0",
   "status": "published",
   "author": {
     "name": "SASSA Grant Hub Editorial Team",
@@ -13,25 +13,28 @@
     "verified": true
   },
   "seo": {
-    "metaTitle": "SRD R370 Grant Status Meanings",
-    "metaDescription": "Understand SRD status results such as approved, pending and declined, and find the next step for each outcome.",
+    "metaTitle": "SRD Status Check: SRD R370 Grant Status Meaning",
+    "metaDescription": "Do an SRD status check with your ID number. See what approved, pending, declined and payment processing mean, plus the SRD payment dates for December 2026.",
     "keywords": [
-      "SRD status meanings",
+      "SRD status check",
+      "srd status check using id number",
+      "sassa status check for srd r370",
+      "srd status check balance",
       "SRD grant status",
       "SASSA SRD approved",
       "SRD pending meaning",
       "SRD declined explained",
-      "SRD R370 status"
+      "srd status check december 2026"
     ]
   },
   "contentBlocks": [
     {
       "id": "hero",
       "type": "hero",
-      "title": "SRD R370 Grant Status — What Each Status Means",
-      "description": "Your SRD R370 grant status changes every month because SASSA re-evaluates eligibility monthly. Learn what each status means for your grant and what to do next.",
-      "readingTime": "3 min read",
-      "lastUpdated": "2026-08-25",
+      "title": "SRD Status Check — What Each Status Means",
+      "description": "Your SRD R370 grant status changes every month because SASSA re-evaluates eligibility monthly. This page explains each status, how to check with your ID number, and the December 2026 payment dates.",
+      "readingTime": "5 min read",
+      "lastUpdated": "2026-12-10",
       "cta": {
         "text": "Check Your Status Now",
         "href": "https://srd.sassa.gov.za"
@@ -60,6 +63,56 @@
       "text": "This guide is specifically for SRD R370 beneficiaries. For other grant types (Older Person, Disability, Child Support, etc.), see our general guide to checking your SASSA status."
     },
     {
+      "id": "dec-2026-h",
+      "type": "heading",
+      "level": 2,
+      "text": "SRD status check for December 2026"
+    },
+    {
+      "id": "dec-2026-p",
+      "type": "paragraph",
+      "text": "The December 2026 SRD R370 batches run from Monday 21 to Wednesday 23 December 2026. Check your status on the official portal from the week before. If your status shows approved, your payment is on the way. If it shows pending, SASSA is still checking your file and you do not need to apply again. Keep your bank details correct, because a failed bank verification delays the payment to a later batch."
+    },
+    {
+      "id": "id-check-h",
+      "type": "heading",
+      "level": 2,
+      "text": "How to do an SRD status check with your ID number"
+    },
+    {
+      "id": "id-check-steps",
+      "type": "steps",
+      "steps": [
+        {
+          "title": "Open the official SRD portal",
+          "description": "Go to srd.sassa.gov.za in your browser. Do not use look-alike sites that ask you to pay for a status check."
+        },
+        {
+          "title": "Enter your ID number and the phone number on your application",
+          "description": "SASSA links the two. Your ID number alone is not enough, because the system also sends a one-time PIN to your registered phone."
+        },
+        {
+          "title": "Enter the OTP you receive by SMS",
+          "description": "The PIN proves the phone number belongs to you. Keep it private. SASSA staff will never ask you for your OTP."
+        },
+        {
+          "title": "Read your status and pay date",
+          "description": "The result shows your status for the current month and any payment date linked to your ID. Take a screenshot for your records."
+        },
+        {
+          "title": "Complete camera or eLife verification if prompted",
+          "description": "Some beneficiaries must do a quick face check. Allow camera access when the browser asks. The check is encrypted and is not stored on your phone."
+        }
+      ]
+    },
+    {
+      "id": "id-check-callout",
+      "type": "callout",
+      "intent": "warning",
+      "title": "A status check is always free",
+      "text": "The SRD status check costs nothing. Ignore any site, app or WhatsApp message that asks for a fee, your card PIN or your OTP to show your status or to release a payment."
+    },
+    {
       "id": "status-meanings-h",
       "type": "heading",
       "level": 3,
@@ -82,7 +135,7 @@
         [
           "Approved",
           "You qualify for payment",
-          "Wait for payment between 25th-30th."
+          "Wait for the December batch dates, 21-23 December 2026."
         ],
         [
           "Payment Processing",
