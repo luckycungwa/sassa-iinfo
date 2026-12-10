@@ -45,7 +45,7 @@ npm start                  # serve the standard Next.js production build
 
 ## Cloudflare Workers deployment
 
-This repository uses `@opennextjs/cloudflare`. Do not use `next export`, `output: "standalone"`, or run `wrangler deploy` before the OpenNext build. The adapter generates `.open-next/worker.js` and `.open-next/assets`, which are configured in `wrangler.jsonc`.
+This repository uses `@opennextjs/cloudflare`. Do not use `next export` or run `wrangler deploy` before the OpenNext build. Keep Next.js `output: "standalone"` enabled: OpenNext uses the standalone build output as its Worker input. The adapter converts the standalone Next.js build and generates `.open-next/worker.js` and `.open-next/assets`, which are configured in `wrangler.jsonc`.
 
 Run a local Workers-runtime preview before deploying:
 
