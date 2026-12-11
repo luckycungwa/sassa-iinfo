@@ -60,20 +60,23 @@ npx wrangler login
 npm run cf:deploy
 ```
 
-The scripts install the OpenNext adapter and Wrangler without changing the project's declared dependencies or lockfile, then build and deploy the Worker. The deploy command uses Wrangler's `--keep-vars` option so dashboard-managed variables are retained.
+The OpenNext adapter and Wrangler are dev dependencies, so `npm ci` installs the locked versions. `keep_vars` in `wrangler.jsonc` retains dashboard-managed variables.
 
 For Cloudflare Workers Builds, connect this repository and configure:
 
 - Root directory: `/`
 - Production branch: `main`
-- Install command: `npm ci`
-- Build command: leave blank
-- Deploy command: `npm run cf:deploy`
-- Non-production branch deploy command: `npm run cf:deploy`
+- Build command: `npm run cf:build`
+- Deploy command: `npx wrangler deploy`
+- Non-production branch deploy command: `npx opennextjs-cloudflare upload`
 
-Set the production build variable `APP_URL=https://www.sassagranthub.co.za`. Add any optional analytics, Search Console or AdSense variables only when they are actually used. Configure secrets and variables in the Cloudflare dashboard; do not commit them.
+Set the build variables `APP_URL=https://www.sassagranthub.co.za` and `NEXT_PUBLIC_ADSENSE_ID` (without it `/ads.txt` is empty). Add the optional analytics, Search Console and ad slot variables only when they are actually used. Configure secrets and variables in the Cloudflare dashboard; do not commit them.
 
 The Worker name is `sassa-grant-hub`. The production custom domain should be attached to that Worker only after the preview has passed route, redirect, sitemap, robots and canonical checks. Keep the existing production host serving traffic until the Cloudflare cutover is deliberately approved.
+
+Prerendered pages are served from a read-only cache, so hourly `revalidate` does not refresh them on Cloudflare. Redeploy after content changes and at the start of each month.
+
+Content JSON is bundled into the Worker by `lib/content-loader.ts`; do not read project files with `fs` at request time.
 
 ## Content and dates
 
