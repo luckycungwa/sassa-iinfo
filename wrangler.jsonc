@@ -1,9 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sassa-grant-hub",
+  "name": "sassagranthub",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-10",
   "compatibility_flags": ["nodejs_compat"],
+  "base_dir": ".",
+  "find_additional_modules": true,
+  "preserve_file_names": true,
+  "rules": [
+    {
+      "type": "Text",
+      "globs": ["content/**/*.json"]
+    }
+  ],
   "upload_source_maps": true,
   "assets": {
     "directory": ".open-next/assets",

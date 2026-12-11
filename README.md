@@ -73,7 +73,7 @@ For Cloudflare Workers Builds, connect this repository and configure:
 
 Set the production build variable `APP_URL=https://www.sassagranthub.co.za`. Add any optional analytics, Search Console or AdSense variables only when they are actually used. Configure secrets and variables in the Cloudflare dashboard; do not commit them.
 
-The Worker name is `sassa-grant-hub`. The production custom domain should be attached to that Worker only after the preview has passed route, redirect, sitemap, robots and canonical checks. Keep the existing production host serving traffic until the Cloudflare cutover is deliberately approved.
+The Worker name is `sassagranthub`. The production custom domain should be attached to that Worker only after the preview has passed route, redirect, sitemap, robots and canonical checks. Keep the existing production host serving traffic until the Cloudflare cutover is deliberately approved.
 
 ## Content and dates
 
