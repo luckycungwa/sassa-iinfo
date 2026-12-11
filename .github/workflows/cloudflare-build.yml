@@ -7,7 +7,6 @@ on:
   push:
     branches:
       - main
-      - fix/cloudflare-workers-opennext-2026-12-10
 
 concurrency:
   group: cloudflare-build-${{ github.ref }}
@@ -33,7 +32,7 @@ jobs:
           cache: npm
 
       - name: Install project dependencies
-        run: npm install --legacy-peer-deps --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: Validate content
         run: npm run validate:content

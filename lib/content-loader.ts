@@ -1,42 +1,40 @@
-import fs from "fs";
-import path from "path";
 import type { BasePage, PageClassification } from "./schema/contentSchema";
 import { validateBasePage } from "./schema/contentSchema";
 
-const CONTENT_DIR = path.resolve(process.cwd(), "content");
+// Content JSON is bundled at build time. Cloudflare Workers has no project
+// filesystem, so reading content/ with `fs` at request time returns a 500.
+type JsonContext = { keys(): string[]; (key: string): unknown };
+declare const require: {
+  context(dir: string, recursive: boolean, filter: RegExp): JsonContext;
+};
+
+const contentFiles = require.context("../content", true, /\.json$/);
 
 let cache: BasePage[] | null = null;
 
-function collectContentPaths(dir: string): string[] {
-  const results: string[] = [];
-  const entries = fs.readdirSync(dir, { withFileTypes: true });
-  for (const entry of entries) {
-    const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      results.push(...collectContentPaths(fullPath));
-    } else if (entry.name.endsWith(".json") && entry.name !== "_index.json") {
-      results.push(fullPath);
-    }
+// Same order as a sorted directory walk: compare one path segment at a time.
+function comparePaths(a: string, b: string): number {
+  const left = a.split("/");
+  const right = b.split("/");
+  for (let i = 0; i < Math.min(left.length, right.length); i++) {
+    if (left[i] !== right[i]) return left[i] < right[i] ? -1 : 1;
   }
-  return results;
+  return left.length - right.length;
 }
 
-function loadFromPaths(contentPaths: string[], rootDir: string): BasePage[] {
+function loadBundledContent(): BasePage[] {
   const pages: BasePage[] = [];
-  for (const filePath of contentPaths) {
-    try {
-      const raw = fs.readFileSync(filePath, "utf-8");
-      const data = JSON.parse(raw) as BasePage;
-      const result = validateBasePage(data);
-      if (result.isValid) {
-        pages.push(data);
-      } else {
-        const relPath = path.relative(rootDir, filePath);
-        console.warn(`[content-loader] Skipping ${relPath}: ${result.errors.join("; ")}`);
-      }
-    } catch (err) {
-      const relPath = path.relative(rootDir, filePath);
-      console.warn(`[content-loader] Error reading ${relPath}: ${err}`);
+  const keys = contentFiles
+    .keys()
+    .filter((key) => key.startsWith("./") && !key.endsWith("/_index.json"))
+    .sort(comparePaths);
+  for (const key of keys) {
+    const data = contentFiles(key) as BasePage;
+    const result = validateBasePage(data);
+    if (result.isValid) {
+      pages.push(data);
+    } else {
+      console.warn(`[content-loader] Skipping ${key}: ${result.errors.join("; ")}`);
     }
   }
   return pages;
@@ -44,7 +42,7 @@ function loadFromPaths(contentPaths: string[], rootDir: string): BasePage[] {
 
 export function loadAllContent(): BasePage[] {
   if (cache) return cache;
-  cache = loadFromPaths(collectContentPaths(CONTENT_DIR), CONTENT_DIR);
+  cache = loadBundledContent();
   return cache;
 }
 
