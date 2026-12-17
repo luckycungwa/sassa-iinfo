@@ -4,8 +4,8 @@
   "classification": "status-meaning",
   "title": "Pending — What Does Pending Mean on SASSA Status Check?",
   "description": "Your SASSA grant status shows 'Pending' — here's what it means, how long it lasts, and what you should do next.",
-  "lastUpdated": "2026-11-12",
-  "version": "1.4.0",
+  "lastUpdated": "2026-12-17",
+  "version": "1.5.0",
   "status": "published",
   "author": {
     "name": "SASSA Grant Hub Editorial Team",
@@ -38,7 +38,7 @@
       "title": "Pending — What It Means for Your Grant",
       "description": "Your SASSA status shows 'Pending' — your application has been received and is under review. Learn what the pending process involves, typical timeframes, and what you should and shouldn't do while waiting for a decision.",
       "readingTime": "4 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-17",
       "cta": {
         "text": "Check Your Status",
         "href": "/status/pending"
@@ -70,12 +70,12 @@
         "Means test calculations take time to process",
         "Manual review may be triggered for complex cases"
       ],
-      "howLongItLasts": "Typically 4–8 weeks from the date of application submission. SRD R370 applications may resolve faster (1–2 weeks).",
+      "howLongItLasts": "There is no single processing time that applies to every SASSA grant or every SRD monthly assessment. The portal may remain on Pending while checks are outstanding. Use the official status service for the latest result and follow any specific instruction shown there.",
       "whatYouShouldDo": [
         "Continue checking your status online",
         "Make sure your contact details are up to date",
         "Respond promptly to any SASSA requests for additional information",
-        "Do not submit a duplicate application — this will cause delays"
+        "Do not submit another application just to try to speed up a pending decision. Follow the instructions on the official portal if you need to correct or update information."
       ],
       "relatedStatuses": [
         {
@@ -89,7 +89,7 @@
       ],
       "whatToCheck": [
         "Check whether your 13-digit ID number and registered phone number are typed correctly on the portal.",
-        "Check if your bank account is active and able to receive electronic fund transfers.",
+        "If your status relates to payment or bank verification, check the payment method details shown in your official account and follow SASSA's instructions. A bank account check is not necessarily relevant to every Pending application.",
         "Check your SMS messages to see if SASSA requested additional identity or biometric verification."
       ]
     },
@@ -104,7 +104,7 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "Submitting a duplicate application thinking it will speed up the process — this actually resets your queue position",
+        "Starting another application is not a reliable way to speed up an existing application. Use the official correction or update process if your details need changing.",
         "Not checking the correct status portal — use srd.sassa.gov.za for SRD grants",
         "Ignoring SASSA requests for additional documents — always respond within the given timeframe",
         "Changing bank details while your application is pending — this can trigger new verification delays"
@@ -119,7 +119,7 @@
     {
       "id": "stuck",
       "type": "paragraph",
-      "text": "A status that stays the same for a while is usually still moving through the review queue, not stuck. For SRD R370, each month is assessed as its own cycle, so a status can sit unchanged for part of the month and then flip when the next review runs. Check your status at srd.sassa.gov.za rather than through third-party sites, since those can show outdated information. If you have been pending longer than the typical window for your grant, see our pending more than 30 days guide, and make sure your status has not quietly moved to something like 'Bank Verification' — that looks inactive but actually means SASSA is waiting on a payment detail on your side.",
+      "text": "A status that has not changed does not, by itself, tell you whether a file is stuck or how long a decision will take. For SRD, assessments are made for individual months, so check the month you selected as well as the current status. Use the official SASSA portal rather than relying on a third-party screenshot or an old result. If the portal gives you an instruction, follow that instruction; if it gives no next step and the delay is concerning, contact SASSA through its published channels.",
       "links": [
         {
           "text": "SRD R370",
@@ -136,19 +136,19 @@
     {
       "id": "depth-example-1",
       "type": "paragraph",
-      "text": "Thandi submitted her first SRD R370 application on 3 November on srd.sassa.gov.za, using her smart ID and the cellphone number registered in her own name. Nine days later the portal still reads Pending. Nothing has gone wrong: Pending is the queue, not a decision, and a brand-new application is expected to sit there while identity and income checks run."
+      "text": "Hypothetical example: a person submits an SRD application and sees Pending when checking later. That status is not an approval or a decline; it means no final outcome is displayed yet. The person should check the correct month and read any message or action request shown by the official portal."
     },
     {
       "id": "depth-example-2",
       "type": "paragraph",
-      "text": "The useful thing she can do is a single, calm audit rather than repeated checking. She confirms the 13-digit ID number has no spaces or transposed digits, confirms the cellphone number on the application is the SIM currently in her phone, and reads her SMS inbox for any message from SASSA asking for a selfie or document. If all three are correct, the only remaining action is to wait for the month to resolve."
+      "text": "The sensible next step is to confirm that the details entered on the official portal are correct, check messages from SASSA, and respond only to requests that can be verified through official channels. Do not share an OTP, PIN, password or banking credentials with anyone offering to speed up the application."
     },
     {
       "id": "depth-example-3",
       "type": "callout",
       "intent": "warning",
       "title": "Do not submit a second application",
-      "text": "A duplicate does not move you forward in the queue and it can leave two records against one ID number. If something genuinely needs correcting, change it on the existing record rather than starting again."
+      "text": "Do not submit another application simply to try to move the process faster. If a detail needs correction, use the official process provided by SASSA rather than relying on advice from an unofficial page or social-media account."
     },
     {
       "id": "depth-official-h",
@@ -159,7 +159,7 @@
     {
       "id": "depth-official-p",
       "type": "paragraph",
-      "text": "SASSA does not publish an individual's position in the queue, so the only authoritative view of your own record is the status screen at srd.sassa.gov.za, opened with the ID number and cellphone number used on the application. General requirements for grant applications, including the documents SASSA asks for, are published at sassa.gov.za. The waiting periods quoted on this page are typical ranges drawn from that published guidance, not a promise about your specific file.",
+      "text": "The public status page does not show an individual's place in a processing queue or guarantee a decision date. The authoritative view of an SRD record is the official SRD portal. General grant requirements and service information are published by SASSA. Any processing estimate shared elsewhere should be treated cautiously unless SASSA has published it for the specific grant and period.",
       "links": [
         {
           "text": "the SRD status portal",
@@ -183,7 +183,7 @@
       "faqs": [
         {
           "question": "How long does the 'Pending' status last?",
-          "answer": "For most grants, pending lasts 4–8 weeks. SRD R370 applications typically resolve within 1–2 weeks. If it has been longer than 8 weeks, contact SASSA."
+          "answer": "There is no single timeframe that applies to every grant or every SRD monthly assessment. Pending means a final outcome is not yet displayed. Check the official portal for updates and follow any instruction shown there."
         },
         {
           "question": "Does 'Pending' mean my application was successful?",
@@ -191,11 +191,11 @@
         },
         {
           "question": "Can I speed up the pending process?",
-          "answer": "No, but you can avoid delays by ensuring all your documents are submitted correctly and responding quickly to any SASSA requests for additional information."
+          "answer": "You cannot force an assessment to finish sooner. You can make sure the details you submit are accurate, respond to verified requests from SASSA, and avoid sharing personal information with anyone promising faster processing."
         },
         {
           "question": "My status hasn't changed in weeks — is something wrong?",
-          "answer": "Usually not. Applications can sit in the review queue for several weeks without visible movement. Confirm you are checking on the official portal, look out for statuses like 'Bank Verification' that need action from you, and contact SASSA only once you are past the typical processing window for your grant type."
+          "answer": "Not necessarily. An unchanged status alone does not establish that something is wrong. Confirm you are checking the correct month and official portal, read any messages or action requests, and contact SASSA through its published channels if you need help."
         },
         {
           "question": "I was pending and now it says Approved but there's no pay date. Is that normal?",
@@ -243,5 +243,5 @@
       "slug": "/guides/how-to-check-sassa-status"
     }
   ],
-  "lastReviewed": "2026-11-12"
+  "lastReviewed": "2026-12-17"
 }
