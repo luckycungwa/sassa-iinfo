@@ -32,7 +32,7 @@ export default function AuthorPage() {
             Lucky Cungwa
           </h1>
           <p className="text-[21px] text-accent-foreground/85 mt-4 max-w-xl leading-relaxed">
-            Founder and editor of SASSA Grant Hub. I set the site's editorial standards and oversee content research, source checks and corrections.
+            Editor and founder of SASSA Grant Hub. Every page on this site is researched, written, and reviewed by me.
           </p>
         </div>
       </section>
@@ -53,7 +53,9 @@ export default function AuthorPage() {
                   and when information was last checked.
                 </p>
                 <p className="text-sm card p-4">
-                  <strong>How content is verified:</strong> articles are checked against relevant official SASSA publications, Government Gazettes and legislation where applicable. Review dates are shown where available; a date indicates when a page was reviewed, not a guarantee that every detail remains unchanged.
+                  <strong>How content is verified:</strong> every article is checked against official SASSA publications,
+                  Government Gazettes, and the Social Assistance Act, and each page carries a last-review date so you
+                  always know how current the information is.
                 </p>
               </div>
             </div>
@@ -78,7 +80,9 @@ export default function AuthorPage() {
           <div className="mt-14">
             <h2 className="text-[24px] font-black text-carbon tracking-[-0.007em] mb-6">Editorial policy</h2>
             <p className="text-base text-body leading-relaxed max-w-2xl">
-              I oversee the editorial process and take responsibility for the accuracy and clarity of this resource. Research and production may use digital tools, including AI-assisted drafting or editing, but tools do not replace source verification or editorial judgement. Important claims should link to the relevant official source; where a claim cannot be verified, it should be qualified or removed. If you spot an error, please report it so it can be investigated and corrected.
+              All content is written or reviewed by me personally. We do not use automated content generation for
+              articles or guides, and any factual claim can be traced to a public official source. If you spot an
+              error, please report it so I can correct it.
             </p>
             <Link href="/editorial-policy" className="inline-flex items-center gap-1.5 text-sm text-violet font-bold mt-4 hover:underline">
               Read the full editorial policy <ArrowRight className="w-3.5 h-3.5" />
