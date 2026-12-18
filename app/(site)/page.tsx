@@ -39,7 +39,7 @@ export const metadata = pageMetadata({
   path: "/",
   absoluteTitle: true,
   socialDescription:
-    "Clear guidance on SASSA statuses, payment dates, grant amounts, applications and appeals. Independent, sourced and updated for November 2026.",
+    "Clear guidance on SASSA statuses, payment dates, grant amounts, applications and appeals. Independent, sourced guidance reviewed against official information.",
 });
 
 const commonProblems = [
@@ -192,11 +192,11 @@ export default function HomePage() {
                   </a>
                 </li>
                 <li>
-                  <Link href="/payment-dates/2026-november" className="group flex items-start gap-3">
+                  <Link href="/payment-dates/2026-december" className="group flex items-start gap-3">
                     <ArrowRight className="w-4 h-4 mt-1 shrink-0 text-white/50 group-hover:text-white transition" aria-hidden="true" />
                     <span>
-                      <span className="block text-sm font-bold text-white group-hover:underline">November 2026 payment dates</span>
-                      <span className="block text-xs text-white/60 mt-0.5">The revised schedule, and why it changed</span>
+                      <span className="block text-sm font-bold text-white group-hover:underline">December 2026 payment dates</span>
+                      <span className="block text-xs text-white/60 mt-0.5">Current schedule and what beneficiaries should check</span>
                     </span>
                   </Link>
                 </li>
