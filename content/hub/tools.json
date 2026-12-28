@@ -5,11 +5,12 @@
   "title": "SASSA Grant Tools and Resources",
   "description": "Interactive tools to help you check eligibility, track applications, and calculate budgets.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

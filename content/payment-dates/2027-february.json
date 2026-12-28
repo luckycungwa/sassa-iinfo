@@ -1,0 +1,258 @@
+{
+  "id": "payment-dates-2027-february",
+  "slug": "/payment-dates/2027-february",
+  "classification": "payment-date",
+  "title": "SASSA Payment Dates February 2027 (Confirmed Schedule)",
+  "description": "SASSA February 2027 payment dates: Older Persons 2 February, Disability 3 February, Children's grants 4 February. What the Budget Speech means for amounts.",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
+  "version": "1.0.0",
+  "status": "published",
+  "author": {
+    "name": "Lucky Cungwa",
+    "role": "Editor",
+    "credentials": "Dates checked against the Department of Social Development's published 2026/2027 payment schedule.",
+    "verified": true
+  },
+  "seo": {
+    "metaTitle": "SASSA Payment Dates February 2027: Confirmed 2, 3, 4 February",
+    "metaDescription": "SASSA pays February 2027 grants on 2 February (Older Persons), 3 February (Disability) and 4 February (Children's grants). Confirmed dates and Budget timing.",
+    "keywords": [
+      "sassa payment dates february 2027",
+      "sassa dates for february 2027",
+      "sassa payment dates 2027",
+      "sassa budget speech 2027 grant increase"
+    ]
+  },
+  "contentBlocks": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "SASSA payment dates for February 2027",
+      "description": "Confirmed dates: Older Persons on Tuesday 2 February, Disability on Wednesday 3 February and Children's grants on Thursday 4 February 2027.",
+      "readingTime": "5 min read",
+      "lastUpdated": "2026-12-27",
+      "cta": {
+        "label": "See all payment dates",
+        "href": "/payment-dates"
+      },
+      "secondaryCta": {
+        "label": "Check your SRD status",
+        "href": "/grants/srd-r370-grant/status-check"
+      }
+    },
+    {
+      "id": "intro",
+      "type": "paragraph",
+      "text": "February 2027 keeps the same three-day pattern as January. Older Persons grants are paid on Tuesday 2 February, Disability grants on Wednesday 3 February and Children's grants on Thursday 4 February. The dates were confirmed for the whole 2026/2027 financial year, so they are not waiting on an announcement.",
+      "links": [
+        {
+          "text": "January 2027 dates",
+          "href": "/payment-dates/2027-january"
+        }
+      ]
+    },
+    {
+      "id": "date-table-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "February 2027 payment dates"
+    },
+    {
+      "id": "dates-table",
+      "type": "table",
+      "caption": "SASSA payment dates for February 2027, confirmed on 20 March 2026",
+      "headers": [
+        "Grant type",
+        "Payment date",
+        "Day",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Older Persons Grant (Pension)",
+          "2 February 2027",
+          "Tuesday",
+          "Confirmed"
+        ],
+        [
+          "Disability Grant",
+          "3 February 2027",
+          "Wednesday",
+          "Confirmed"
+        ],
+        [
+          "Children's Grants (CSG, Foster Care, CDG)",
+          "4 February 2027",
+          "Thursday",
+          "Confirmed"
+        ],
+        [
+          "Social Relief of Distress (SRD R370)",
+          "Not yet announced",
+          "Month-end batches",
+          "Not announced — check the SRD portal"
+        ]
+      ]
+    },
+    {
+      "id": "budget-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "Does the Budget change the February payment?"
+    },
+    {
+      "id": "budget-p",
+      "type": "paragraph",
+      "text": "The February Budget Speech is where the government announces grant amounts for the next financial year, but a new amount normally starts with the April pay run, not the February one. Until then the current rates apply: R2,400 for Older Persons, Disability and Care Dependency, R2,420 for Older Persons aged 75 and older and for War Veterans, R1,300 for Foster Child, R580 for Child Support and Grant-in-Aid, and R370 for SRD.",
+      "links": [
+        {
+          "text": "current grant amounts",
+          "href": "/guides/sassa-grant-amounts"
+        }
+      ]
+    },
+    {
+      "id": "budget-callout",
+      "type": "callout",
+      "intent": "info",
+      "title": "Where the increase is confirmed",
+      "text": "Only the Minister of Finance announces a grant increase, in the Budget Speech, and SASSA then pays the new amount from April. A WhatsApp message, a Facebook page or a website that claims an increase is confirmed before that speech is guessing."
+    },
+    {
+      "id": "srd-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "SRD R370 in February 2027"
+    },
+    {
+      "id": "srd-p",
+      "type": "paragraph",
+      "text": "February is a short month, so the SRD batch window usually sits in the last week. SASSA has not published the February 2027 dates yet. Your own pay day is shown in the official SRD portal against your ID number. If the money has not arrived five working days after the last batch, check your banking details before you contact SASSA.",
+      "links": [
+        {
+          "text": "bank verification process",
+          "href": "/banking/bank-verification-process"
+        }
+      ]
+    },
+    {
+      "id": "review-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "If your grant is under review"
+    },
+    {
+      "id": "review-p",
+      "type": "paragraph",
+      "text": "A review notice can pause a payment even when your date is confirmed. Answer the notice with the documents it asks for, at the office it names, before the deadline. If you miss the appointment, the grant can be suspended and you will need to apply for restoration. Do not pay anyone to speed up a review.",
+      "links": [
+        {
+          "text": "what a review notice means",
+          "href": "/news/sassa-grant-review-crackdown-2026"
+        },
+        {
+          "text": "restore a suspended grant",
+          "href": "/guides/sassa-suspense-restoration-guide"
+        }
+      ]
+    },
+    {
+      "id": "faq-block",
+      "type": "faq",
+      "title": "February 2027 questions",
+      "faqs": [
+        {
+          "question": "What are the SASSA payment dates for February 2027?",
+          "answer": "Older Persons grants on Tuesday 2 February 2027, Disability grants on Wednesday 3 February and Children's grants on Thursday 4 February."
+        },
+        {
+          "question": "Will my grant increase in February 2027?",
+          "answer": "No. Even if an increase is announced in the February Budget Speech, the new amounts normally start in April. February is usually paid at the current rate."
+        },
+        {
+          "question": "When is SRD R370 paid in February 2027?",
+          "answer": "SASSA has not announced the February 2027 SRD batches. SRD pays in month-end batches, and your personal pay day appears in the official SRD portal."
+        },
+        {
+          "question": "What happens if my payment does not reflect on 2 February?",
+          "answer": "Bank transfers can take up to three working days. Check that your account is open and in your own name, then check your status in the SRD portal. Escalate through SASSA's official channels if nothing appears after five working days."
+        }
+      ]
+    },
+    {
+      "id": "sources-block",
+      "type": "sources",
+      "title": "Sources & verification",
+      "note": "February 2027 dates were checked against the Department of Social Development's published 2026/2027 payment schedule. Amounts were checked against the April 2026 increase. The SRD R370 batch window for February 2027 is not yet published. Page reviewed 27 December 2026.",
+      "sources": [
+        {
+          "label": "Department of Social Development — SASSA confirms 2026/2027 Social Grant Payment Schedule and Increases",
+          "url": "https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-sassa-confirms-2026-2027-social-grant-payment-schedule-and-increases"
+        },
+        {
+          "label": "SASSA official website",
+          "url": "https://www.sassa.gov.za"
+        },
+        {
+          "label": "SASSA official SRD portal",
+          "url": "https://srd.sassa.gov.za"
+        }
+      ]
+    },
+    {
+      "id": "related-pages-2027feb",
+      "type": "link-grid",
+      "title": "Related pages",
+      "links": [
+        {
+          "title": "All SASSA payment dates",
+          "href": "/payment-dates",
+          "description": "The full schedule, including 2027 dates"
+        },
+        {
+          "title": "January 2027 payment dates",
+          "href": "/payment-dates/2027-january",
+          "description": "The previous pay cycle"
+        },
+        {
+          "title": "March 2027 payment dates",
+          "href": "/payment-dates/2027-march",
+          "description": "The next cycle after February"
+        },
+        {
+          "title": "SASSA grant amounts",
+          "href": "/guides/sassa-grant-amounts",
+          "description": "Every current grant value"
+        },
+        {
+          "title": "Bank verification process",
+          "href": "/banking/bank-verification-process",
+          "description": "Why a payment can be held"
+        }
+      ]
+    }
+  ],
+  "relatedPages": [
+    {
+      "title": "All Payment Dates",
+      "slug": "/payment-dates"
+    },
+    {
+      "title": "January 2027",
+      "slug": "/payment-dates/2027-january"
+    },
+    {
+      "title": "March 2027",
+      "slug": "/payment-dates/2027-march"
+    },
+    {
+      "title": "SASSA Grant Amounts",
+      "slug": "/guides/sassa-grant-amounts"
+    },
+    {
+      "title": "Bank Verification",
+      "slug": "/banking/bank-verification-process"
+    }
+  ]
+}

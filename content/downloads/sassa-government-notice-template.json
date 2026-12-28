@@ -5,11 +5,12 @@
   "title": "SASSA Government Gazette Notice Reference Guide",
   "description": "Reference guide to the official Government Gazette notices that govern SASSA grant amounts, means test thresholds and payment regulations — and how to find them on gov.za.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

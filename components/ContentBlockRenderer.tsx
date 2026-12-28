@@ -7,6 +7,7 @@ import HeroSection from "./HeroSection";
 import { CATEGORY_THEMES } from "../lib/theme/category-theme";
 import type { CategoryTheme } from "../lib/theme/category-theme";
 import Image from "next/image";
+import ContentStandardNotice from "./ContentStandardNotice";
 
 function useCategoryTheme(classification?: string): CategoryTheme {
   if (classification && classification in CATEGORY_THEMES) {
@@ -349,6 +350,7 @@ export function EditorialRenderer({ page, blocks, notice }: EditorialRendererPro
       {heroBlock && <Block block={heroBlock} classification={page.classification} />}
       <PageShell page={page}>
         {notice}
+        {page.contentStandard && <ContentStandardNotice kind={page.contentStandard} />}
         <TableOfContents />
         {contentBlocks.map((block, i) => (
           <Block key={block.id || i} block={block} classification={page.classification} />

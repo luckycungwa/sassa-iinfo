@@ -5,11 +5,12 @@
   "title": "SASSA Grant Eligibility Guide",
   "description": "Find out which SASSA grant you qualify for based on your personal circumstances. Situation-based guides for unemployed, students, seniors, disabled, and more.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "2.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

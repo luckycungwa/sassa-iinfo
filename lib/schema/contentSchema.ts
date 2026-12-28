@@ -284,6 +284,11 @@ export interface BasePage {
   topics?: string[];
   /** ISO date the page's facts were last checked against official sources. */
   lastReviewed?: string;
+  /**
+   * Marks pages that touch health or legal process. The renderer shows a
+   * standing notice: no clinician or lawyer reviews this page.
+   */
+  contentStandard?: "medical" | "legal";
   readingTime?: string;
   version: string;
   status: ContentStatus;

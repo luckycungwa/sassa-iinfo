@@ -4,13 +4,14 @@
   "classification": "grant-detail",
   "title": "Older Person Grant (State Pension)",
   "description": "The SASSA Older Person Grant provides a monthly income to South Africans aged 60 and older who meet the means test requirements.",
-  "lastUpdated": "2026-08-25",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "readingTime": "22 min read",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {
@@ -48,7 +49,7 @@
       "title": "Older Person Grant (State Pension)",
       "description": "Complete guide to the SASSA Older Person Grant: R2,400 per month, eligibility criteria, required documents, application steps, and appeal process for seniors aged 60+.",
       "readingTime": "22 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-27",
       "cta": {
         "label": "Check Eligibility",
         "href": "/eligibility/i-am-over-60"
@@ -223,13 +224,13 @@
         [
           "Single applicant",
           "~R112,200/year (about R9,350/month)",
-          "~R117,000/year",
+          "~R169,800/year",
           "~R1,584,000"
         ],
         [
           "Married couple (combined)",
           "~R224,400/year (about R18,700/month)",
-          "~R229,200/year",
+          "~R282,000/year",
           "~R3,168,000"
         ]
       ],
@@ -245,10 +246,10 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "Example 1 (single): Thandi is 68 and earns R9,450/month (R113,400/year), about R1,200 above the limit. Her grant is reduced by about R600, so she receives roughly R1,800/month instead of the full R2,400.",
+        "Example 1 (single): Thandi is 68 and earns R9,450/month (R113,400/year), about R1,200 above the limit. Her grant is reduced by about R600 a year (about R50 a month), so she receives roughly R2,350/month instead of the full R2,400.",
         "Example 2 (single): Sipho is 72 with no income. He receives the full R2,400/month.",
-        "Example 3 (married): A couple with combined income of R19,700/month (R236,400/year) is above the zero point, so neither receives the grant.",
-        "Example 4 (married): A couple with combined income of R18,900/month (R226,800/year) is R2,400 above the full limit, so each partner's grant is reduced by about R1,200 to roughly R1,200/month."
+        "Example 3 (married): A couple with combined income of R19,700/month (R236,400/year) is above the full-grant limit but below the zero point of about R282,000/year, so each partner can still receive a reduced grant.",
+        "Example 4 (married): A couple with combined income of R18,900/month (R226,800/year) is R2,400 above the full limit. The grant is cut by R1 for every R2 over, so about R1,200 a year (R100 a month) comes off each grant."
       ]
     },
     {
@@ -706,7 +707,7 @@
         },
         {
           "question": "How is the grant reduced if my income is too high?",
-          "answer": "The grant is reduced by roughly R1 for every R2 of income above the full-grant limit. For example, a single person earning R1,200 above the limit would receive about R600 less per month."
+          "answer": "The grant is reduced by roughly R1 for every R2 of income above the full-grant limit. For example, a single person earning R1,200 a year above the limit would receive about R600 less a year, which is about R50 less a month."
         },
         {
           "question": "Do both spouses' incomes count?",

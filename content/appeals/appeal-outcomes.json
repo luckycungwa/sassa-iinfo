@@ -2,14 +2,16 @@
   "id": "appeal-outcomes",
   "slug": "/appeals/appeal-outcomes",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "SASSA Appeal Outcomes: What Happens After You Appeal?",
   "description": "Complete guide to possible SASSA appeal outcomes — Upheld, Dismissed, Partially Upheld, or Referred Back — and what each outcome means for your grant payments.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

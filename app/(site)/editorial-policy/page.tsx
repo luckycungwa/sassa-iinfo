@@ -1,5 +1,5 @@
 import { pageMetadata } from "@/lib/metadata";
-import { FileText, Shield, Clock, CheckCircle, AlertTriangle, Search, UserCheck } from "lucide-react";
+import { FileText, Shield, Clock, CheckCircle, AlertTriangle, Search, UserCheck, Stethoscope } from "lucide-react";
 
 export const metadata = pageMetadata({
   title: "Editorial Policy | SASSA Grant Hub",
@@ -34,6 +34,11 @@ const principles = [
     icon: UserCheck,
     title: "Authorship",
     desc: "Lucky Cungwa, founder of 44tagstudios, is the editor and publisher. Digital tools, including AI-assisted drafting or editing, may support research and production. Automated output is not published without human review: the editor is responsible for checking sources, dates, calculations and instructions before publication. Author and review details are shown where available.",
+  },
+  {
+    icon: Stethoscope,
+    title: "Health and Legal Content",
+    desc: "Pages about medical assessments, disability, care dependency and appeals are written from official documents only: SASSA and Department of Social Development assessment forms, the Social Assistance Act and its regulations, and published SASSA directives. These pages explain the process and the documents you need. They are not medical or legal advice. No doctor, nurse or lawyer reviews them, and we do not claim that one does. If your health or your legal position is in question, speak to a doctor, a clinic or a legal aid office. Every medical and appeals page shows this limit in a notice.",
   },
   {
     icon: AlertTriangle,
@@ -87,6 +92,7 @@ export default function EditorialPolicyPage() {
           Substantive corrections to published content are logged below. Minor clarifications and formatting changes are not listed.
         </p>
         <div className="space-y-2 text-xs text-muted-foreground font-mono">
+          <p><span className="text-accent-dark">2026-12-27:</span> Added the health and legal content standard. Re-checked every grant amount, means-test limit and payment date against SASSA and National Treasury figures. Corrected three errors found in that check: the income level at which the Older Person, Disability and Care Dependency grants fall to zero, and the claim that the Child Support Grant is reduced on a sliding scale.</p>
           <p><span className="text-accent-dark">2026-07-01:</span> Initial publication of editorial policy.</p>
         </div>
       </div>

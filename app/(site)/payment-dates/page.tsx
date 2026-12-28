@@ -43,9 +43,9 @@ export const revalidate = 3600;
 
 export function generateMetadata(): Metadata {
   return pageMetadata({
-    title: "SASSA Payment Dates 2026: Full Monthly Schedule",
+    title: "SASSA Payment Dates 2026 & 2027: Full Monthly Schedule",
     description:
-      "The full 2026 SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised and provisional dates.",
+      "The full SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised 2026 dates and the confirmed January to March 2027 dates.",
     path: "/payment-dates",
     absoluteTitle: true,
   });
@@ -59,7 +59,7 @@ export default function PaymentDatesPage() {
   const current = currentMonth ?? fallbackMonth;
   const faqs = paymentFaqs(current, nextMonth);
 
-  const pageSchema = webpageSchema("SASSA Payment Dates 2026 — Full Monthly Schedule", "The full 2026 SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised and provisional dates.", "/payment-dates");
+  const pageSchema = webpageSchema("SASSA Payment Dates 2026 & 2027 — Full Monthly Schedule", "The full SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised 2026 dates and the confirmed January to March 2027 dates.", "/payment-dates");
   const breadcrumb = breadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Payment Dates", url: "/payment-dates" },
@@ -75,10 +75,16 @@ export default function PaymentDatesPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-bold text-muted uppercase tracking-widest mb-3">payment calendar · updated {PAYMENT_DATA_UPDATED}</p>
           <h1 className="text-[40px] md:text-[57px] font-black text-white leading-[1.15] tracking-[-0.007em]">
-            SASSA payment dates for 2026
+            SASSA payment dates for 2026 and 2027
           </h1>
           <p className="text-[21px] text-white/80 mt-4 max-w-xl leading-relaxed">
-            Every month of 2026 at a glance — including the revised November schedule and provisional December dates for Older Persons, Disability, Children&apos;s and SRD R370 grants.
+            Every month at a glance — the revised 2026 schedule plus the confirmed January, February and March 2027 dates for Older Persons, Disability, Children&apos;s and SRD R370 grants.
+          </p>
+          <p className="text-sm text-white/70 mt-4 max-w-xl leading-relaxed">
+            January 2027: Older Persons on Tuesday 5 January, Disability on Wednesday 6 January, Children&apos;s grants on Thursday 7 January.{" "}
+            <Link href="/payment-dates/2027-january" className="font-bold text-accent underline underline-offset-2">
+              See the January 2027 page
+            </Link>.
           </p>
           {current.notes && (
             <p className="text-sm text-accent mt-4 max-w-xl leading-relaxed font-medium">
@@ -95,6 +101,10 @@ export default function PaymentDatesPage() {
           <p className="mt-4 text-sm font-bold">
             <Link href="/news/sassa-november-2026-payment-dates-revised" className="text-accent hover:underline">
               Why the November 2026 dates changed →
+            </Link>
+            <span className="text-white/30 mx-3">|</span>
+            <Link href="/news/sassa-grant-increase-2027" className="text-accent hover:underline">
+              Will grants increase in 2027? →
             </Link>
           </p>
         </div>

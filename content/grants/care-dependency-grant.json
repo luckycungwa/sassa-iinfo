@@ -2,9 +2,13 @@
   "id": "grant-care-dependency",
   "slug": "/grants/care-dependency-grant",
   "classification": "grant-detail",
+
+  "contentStandard": "medical",
   "title": "Care Dependency Grant — Complete Guide 2026",
   "description": "Complete guide to the SASSA Care Dependency Grant: R2,400 per month for caregivers of children with severe disabilities, medical assessment process, required documents, and application steps.",
-  "lastUpdated": "2026-08-25",
+  "lastUpdated": "2026-12-27",
+
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "readingTime": "21 min read",
   "status": "published",
@@ -35,7 +39,7 @@
       "title": "Care Dependency Grant",
       "description": "Complete guide to the SASSA Care Dependency Grant: R2,400 per month for caregivers of children with severe disabilities who need full-time care at home. Medical assessment process, required documents, application steps, and what happens when the child turns 18.",
       "readingTime": "21 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-27",
       "cta": {
         "label": "Check Eligibility",
         "href": "/eligibility/i-am-a-caregiver"
@@ -126,7 +130,7 @@
         "The child must be under 18 years old",
         "A SASSA medical officer must confirm the child has a severe, permanent disability requiring full-time home care",
         "The child must not be cared for in a state-funded institution for more than 6 months",
-        "Means Test (2026): income test only — no asset test. Single caregiver income below R288,000/year (R24,000/month) qualifies in full; above that the grant reduces by about R1 for every R2 of extra income, reaching zero at about R292,800/year. Married couples: combined income below R576,000/year (R48,000/month).",
+        "Means Test (2026): income test only — no asset test. Single caregiver income below R288,000/year (R24,000/month) qualifies in full; above that the grant reduces by about R1 for every R2 of extra income, reaching zero at about R345,600/year. Married couples: combined income below R576,000/year (R48,000/month) for the full grant.",
         "You must be the child's parent or primary caregiver"
       ],
       "restrictions": [
@@ -358,8 +362,8 @@
         ],
         [
           "Single caregiver",
-          "Above about R24,400",
-          "Above about R292,800",
+          "Above about R28,800",
+          "Above about R345,600",
           "No grant"
         ],
         [
@@ -375,7 +379,7 @@
           "No grant"
         ]
       ],
-      "caption": "The grant reduces by about R1 for every R2 of income above the threshold, reaching zero at about R292,800 a year for a single caregiver."
+      "caption": "The grant reduces by about R1 for every R2 of income above the threshold, reaching zero at about R345,600 a year for a single caregiver."
     },
     {
       "id": "cd-means-example",
@@ -386,7 +390,7 @@
     {
       "id": "cd-means-example-text",
       "type": "paragraph",
-      "text": "The reduction works like this: for every R2 your income is above the threshold, the grant drops by about R1. A single caregiver earning R25,000 a month (R300,000 a year) is R12,000 above the R288,000 threshold, so the reduction is about R6,000 — more than the grant value, so the application would not qualify at that income. The reduction only protects a partial grant for incomes only slightly above the line. If your income is close to the threshold, apply anyway and let SASSA calculate the exact amount."
+      "text": "The reduction works like this: for every R2 your income is above the threshold, the grant drops by about R1 a year. A single caregiver earning R25,000 a month (R300,000 a year) is R12,000 above the R288,000 threshold, so the grant drops by about R6,000 a year, which is about R500 a month. The grant is worth R28,800 a year, so a reduced grant of roughly R1,900 a month still applies. The grant reaches zero at about R345,600 a year. If your income is close to the threshold, apply anyway and let SASSA calculate the exact amount."
     },
     {
       "id": "cd-payment-h",

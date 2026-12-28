@@ -5,11 +5,12 @@
   "title": "How to Register on the SRD Portal — Create Your SASSA Online Account",
   "description": "Step-by-step guide to registering on the SASSA SRD portal at srd.sassa.gov.za: create an account, log in, check your status, update details, and manage your grant online.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

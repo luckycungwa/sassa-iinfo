@@ -2,14 +2,16 @@
   "id": "appeal-after-income-source",
   "slug": "/appeals/appeal-after-income-source",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "Appealing a Decline Due to Alternative Income Source Detection",
   "description": "What to do when SASSA declines your grant saying you have an alternative income source but the deposits in your account are not actual income. Sworn affidavit and appeal strategy.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

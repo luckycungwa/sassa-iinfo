@@ -5,11 +5,12 @@
   "title": "SASSA Payment Methods and Banking",
   "description": "Learn about SASSA payment options: bank deposits, Cash Send, and collection at pay points.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

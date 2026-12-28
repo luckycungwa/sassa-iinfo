@@ -377,3 +377,7 @@ h1 {
   opacity: 1;
   transform: rotate(3deg) translate(0px, -4px);
 }
+/* Hide the consent notice as soon as a stored choice is found, before paint. */
+.consent-decided [data-consent-banner] {
+  display: none;
+}

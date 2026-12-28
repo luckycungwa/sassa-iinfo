@@ -5,11 +5,12 @@
   "title": "SASSA Consent Form for Bank Payment — Direct Deposit Authorisation",
   "description": "The consent form required to submit, update, or change your bank details so your social grant pays directly into your commercial bank account instead of cash points.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

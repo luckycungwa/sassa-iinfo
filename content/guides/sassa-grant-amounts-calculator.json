@@ -5,12 +5,13 @@
   "title": "SASSA Grant Calculator — Estimate Your Monthly Grant Total 2026",
   "description": "Use our interactive SASSA grant calculator to estimate how much you could receive each month from social grants. Based on your age, dependants, disability, and other factors.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "readingTime": "2 min read",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

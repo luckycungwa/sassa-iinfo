@@ -5,11 +5,12 @@
   "title": "Grant Library — All SASSA Social Grants",
   "description": "Browse every SASSA social grant available in South Africa. Compare amounts, eligibility, and application requirements. Find the right grant for your situation with our eligibility checker and quick navigation.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "2.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "credentials": "Verified against official SASSA publications",
     "verified": true
   },

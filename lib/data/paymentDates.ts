@@ -27,7 +27,7 @@ export interface PaymentMonth {
   description?: string;
 }
 
-export const PAYMENT_DATA_UPDATED = "10 December 2026";
+export const PAYMENT_DATA_UPDATED = "27 December 2026";
 
 export const paymentMonths: PaymentMonth[] = [
   {
@@ -273,6 +273,72 @@ export const paymentMonths: PaymentMonth[] = [
     },
     notes: "Confirmed by SASSA's 30 November 2026 festive-season statement and the Department of Social Development's 2026/2027 schedule. Older Persons 2 Dec, Disability 3 Dec, Children 4 Dec, notified review cases 7 Dec. SRD R370 batches run 21-23 December 2026. SASSA offices close 28 Dec 2026 to 4 Jan 2027; payments continue. January 2027 cycle: 5, 6 and 7 January, review cases 8 January.",
     description: "SASSA confirmed December 2026 permanent-grant dates: Older Persons on Wednesday 2 December, Disability on Thursday 3 December and Children's grants on Friday 4 December, with Monday 7 December reserved for beneficiaries notified about a grant review or verification. The December SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026. SASSA offices close nationwide from 28 December 2026 to 4 January 2027, but the agency says payments continue on schedule. The January 2027 cycle starts with Older Persons on Tuesday 5 January, Disability on Wednesday 6 January, Children's grants on Thursday 7 January and review cases on Friday 8 January.",
+  },
+  // January to March 2027 come from the same published 2026/2027 financial-year
+  // schedule that National Treasury approved on 20 March 2026 (DSD notice).
+  // No grant increase has been announced for these months.
+  {
+    id: "2027-01",
+    slug: "2027-january",
+    year: 2027,
+    month: 1,
+    monthLabel: "January",
+    label: "January 2027",
+    isCurrent: false,
+    isFuture: false,
+    status: "confirmed",
+    confirmedOn: "2026-03-20",
+    review: "",
+    dates: {
+      olderPersons: "5 Jan 2027",
+      disability: "6 Jan 2027",
+      children: "7 Jan 2027",
+      srd: srdWindowLabel("2027-01"),
+    },
+    notes: "The first pay cycle of 2027. Older Persons are paid on Tuesday 5 January, Disability on Wednesday 6 January and Children's grants on Thursday 7 January. SASSA offices reopen on 4 January 2027 after the festive-season closure, so apply or update details before the pay week if you can. No grant increase applies in January: the April 2026 amounts stay in force until the February 2027 Budget.",
+    description: "SASSA pays January 2027 grants on Tuesday 5 January (Older Persons), Wednesday 6 January (Disability) and Thursday 7 January (Children's grants). These dates come from the 2026/2027 financial-year schedule that National Treasury approved on 20 March 2026, so they are published dates, not predictions. The SRD R370 batch window for January 2027 has not been announced yet; check your own record in the SRD portal. Amounts are unchanged from April 2026 until a new increase is announced in the 2027 Budget.",
+  },
+  {
+    id: "2027-02",
+    slug: "2027-february",
+    year: 2027,
+    month: 2,
+    monthLabel: "February",
+    label: "February 2027",
+    isCurrent: false,
+    isFuture: false,
+    status: "confirmed",
+    confirmedOn: "2026-03-20",
+    review: "",
+    dates: {
+      olderPersons: "2 Feb 2027",
+      disability: "3 Feb 2027",
+      children: "4 Feb 2027",
+      srd: srdWindowLabel("2027-02"),
+    },
+    notes: "Older Persons are paid on Tuesday 2 February, Disability on Wednesday 3 February and Children's grants on Thursday 4 February. The February Budget Speech is where any 2027/28 grant increase is announced, but a new amount normally starts in April, so February payments should still reflect the current rates.",
+    description: "February 2027 grant dates are Tuesday 2 February for Older Persons, Wednesday 3 February for Disability and Thursday 4 February for Children's grants. They follow the schedule approved for the 2026/2027 financial year. Any grant increase announced in the February Budget Speech usually takes effect in April, not in the February pay run. SRD R370 pays in a separate month-end batch that SASSA confirms closer to the time.",
+  },
+  {
+    id: "2027-03",
+    slug: "2027-march",
+    year: 2027,
+    month: 3,
+    monthLabel: "March",
+    label: "March 2027",
+    isCurrent: false,
+    isFuture: false,
+    status: "confirmed",
+    confirmedOn: "2026-03-20",
+    review: "",
+    dates: {
+      olderPersons: "2 Mar 2027",
+      disability: "3 Mar 2027",
+      children: "4 Mar 2027",
+      srd: srdWindowLabel("2027-03"),
+    },
+    notes: "Older Persons are paid on Tuesday 2 March, Disability on Wednesday 3 March and Children's grants on Thursday 4 March. March is the last month covered by the published 2026/2027 schedule, so the April 2027 dates will be published separately. Watch for the new grant amounts from April.",
+    description: "March 2027 payments are scheduled for Tuesday 2 March (Older Persons), Wednesday 3 March (Disability) and Thursday 4 March (Children's grants). This is the last month in the published 2026/2027 schedule, so confirm the April 2027 dates before planning around them. If a grant increase is announced in the February Budget, the new amounts usually start with the April pay run.",
   },
 ];
 

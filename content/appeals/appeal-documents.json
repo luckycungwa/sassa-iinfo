@@ -2,14 +2,16 @@
   "id": "appeal-documents",
   "slug": "/appeals/appeal-documents",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "Required Documents for SASSA Grant Appeal",
   "description": "Complete checklist of documents you need to submit a successful SASSA grant appeal, including certification requirements and where to upload them.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

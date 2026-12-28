@@ -40,9 +40,27 @@ export const SITE_DESCRIPTION =
 
 export const SITE_TAGLINE = "Check Your SASSA Status. Understand Your Next Step.";
 
-export const SITE_OPERATOR = "44tagstudios";
+export const SITE_OPERATOR = "44Tag Studios";
 
 export const SITE_OPERATOR_URL = "https://44tagstudios.co.za";
+
+/**
+ * Publisher contact details, taken from the operator's own contact page
+ * (44tagstudios.co.za/contact, checked 27 December 2026). No street address
+ * is published by the operator, so none is shown here.
+ */
+export const PUBLISHER_CONTACT = {
+  legalName: "44Tag Studios",
+  email: "44tagstudios@gmail.com",
+  phone: "+27 69 494 4349",
+  phoneDisplay: "069 494 4349",
+  whatsapp: "https://wa.me/27694944349",
+  city: "Johannesburg",
+  country: "ZA",
+  countryName: "South Africa",
+  hours: "Monday to Friday, 09:00 to 17:00 (SAST)",
+  responseTime: "We normally answer within two working days.",
+} as const;
 
 export const SITE_EDITOR = "Lucky Cungwa";
 

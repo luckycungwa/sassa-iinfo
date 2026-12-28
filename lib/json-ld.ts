@@ -1,5 +1,5 @@
 import { TEAM } from "./team";
-import { SITE_URL } from "./site";
+import { SITE_URL, PUBLISHER_CONTACT } from "./site";
 
 const siteUrl = SITE_URL;
 
@@ -160,6 +160,26 @@ export function organizationSchema() {
       name: "Lucky Cungwa",
       url: "https://44tagstudios.co.za",
     },
+    parentOrganization: {
+      "@type": "Organization",
+      name: PUBLISHER_CONTACT.legalName,
+      url: "https://44tagstudios.co.za",
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: PUBLISHER_CONTACT.city,
+      addressCountry: PUBLISHER_CONTACT.country,
+    },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "editorial",
+        email: PUBLISHER_CONTACT.email,
+        telephone: PUBLISHER_CONTACT.phone,
+        areaServed: "ZA",
+        availableLanguage: ["en", "zu", "af"],
+      },
+    ],
   };
 }
 
@@ -195,7 +215,24 @@ export function contactPageSchema() {
     "@type": "ContactPage",
     "@id": `${siteUrl}/contact`,
     name: "Contact SASSA Grant Hub",
-    description: "Contact the SASSA Grant Hub editorial team about corrections or content questions.",
+    description: "Contact the SASSA Grant Hub editor about corrections or content questions.",
+    mainEntity: {
+      "@type": "Organization",
+      name: "SASSA Grant Hub",
+      url: siteUrl,
+      email: PUBLISHER_CONTACT.email,
+      telephone: PUBLISHER_CONTACT.phone,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: PUBLISHER_CONTACT.city,
+        addressCountry: PUBLISHER_CONTACT.country,
+      },
+      parentOrganization: {
+        "@type": "Organization",
+        name: PUBLISHER_CONTACT.legalName,
+        url: "https://44tagstudios.co.za",
+      },
+    },
   };
 }
 

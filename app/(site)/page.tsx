@@ -33,7 +33,7 @@ import {
 export const revalidate = 3600;
 
 export const metadata = pageMetadata({
-  title: "SASSA Grant Hub 2026 | Grant Status, Payment Dates & Appeals",
+  title: "SASSA Grant Hub | Grant Status, Payment Dates & Appeals",
   description:
     "Understand your SASSA status, payment dates, grant amounts, applications and appeals. Independent guidance with direct links to official SASSA services.",
   path: "/",

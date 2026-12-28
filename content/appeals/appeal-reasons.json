@@ -2,14 +2,16 @@
   "id": "appeal-reasons",
   "slug": "/appeals/appeal-reasons",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "Common Reasons for SASSA Grant Decline & How to Appeal Them",
   "description": "Every official SASSA decline reason explained with the exact appeal strategy for each, including UIF, NSFAS, bank verification, means test, and identity verification failures.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

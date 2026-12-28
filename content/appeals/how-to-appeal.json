@@ -2,9 +2,13 @@
   "id": "appeal-how-to-appeal",
   "slug": "/appeals/how-to-appeal",
   "classification": "appeal-guide",
+
+  "contentStandard": "legal",
   "title": "How to Appeal a Declined SASSA Grant Application",
   "description": "Complete guide to appealing a declined SASSA grant through the Independent Tribunal for Social Assistance Appeals (ITSAA): every step for SRD and permanent grants, documents that win appeals, decline codes explained, timelines, and what to do after the ruling.",
   "lastUpdated": "2026-08-25",
+
+  "lastReviewed": "2026-12-27",
   "version": "2.0.0",
   "status": "published",
   "author": {

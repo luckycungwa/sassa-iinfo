@@ -4,13 +4,14 @@
   "classification": "grant-detail",
   "title": "Child Support Grant",
   "description": "The SASSA Child Support Grant provides R580 per month per child to caregivers who meet the means test requirements.",
-  "lastUpdated": "2026-08-25",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "readingTime": "24 min read",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {
@@ -49,7 +50,7 @@
       "title": "Child Support Grant",
       "description": "Complete guide to the SASSA Child Support Grant: R580 per child, means test limits, what counts as income, required documents, application steps, and appeals.",
       "readingTime": "24 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-27",
       "cta": {
         "label": "Check Eligibility",
         "href": "/eligibility"
@@ -372,7 +373,7 @@
     {
       "id": "deepdive-meanstest-p1",
       "type": "paragraph",
-      "text": "For the Child Support Grant, the means test looks only at income, not at assets. The caregiver's income must fall below the threshold for a full grant. Above the threshold, the grant is reduced on a sliding scale rather than being refused outright. The figures below are the 2026 limits; confirm them on the official SASSA channels as they can change each budget year."
+      "text": "For the Child Support Grant, the means test looks only at income, not at assets. The caregiver's income must fall below the limit to qualify. The grant is all or nothing: there is no reduced or partial Child Support Grant. If the caregiver's income is above the limit, the application is refused, and the caregiver can apply again if their income later falls below the limit. The figures below are the 2026 limits; confirm them on the official SASSA channels as they can change each budget year."
     },
     {
       "id": "deepdive-meanstest-table",
@@ -386,12 +387,12 @@
         [
           "Single primary caregiver",
           "~R5,800 per month",
-          "Grant reduced on a sliding scale (roughly R1 less for every R2 of income above the limit)"
+          "No grant is paid. There is no partial Child Support Grant."
         ],
         [
           "Married couple (combined)",
           "~R11,600 per month",
-          "Grant reduced on a sliding scale in the same way"
+          "No grant is paid. There is no partial Child Support Grant."
         ]
       ],
       "caption": "Child Support Grant means-test thresholds for 2026"

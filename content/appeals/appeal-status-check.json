@@ -2,14 +2,15 @@
   "id": "appeal-status-check",
   "slug": "/appeals/appeal-status-check",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "How to Check Your SASSA Appeal Status — Track Your ITSAA Appeal",
   "description": "Step-by-step guide to checking your SASSA appeal status online. How to track your ITSAA appeal using your reference number, ID, and phone number.",
   "lastUpdated": "2026-12-10",
   "version": "1.1.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

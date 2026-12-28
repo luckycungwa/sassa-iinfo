@@ -5,11 +5,12 @@
   "title": "SASSA Frequently Asked Questions",
   "description": "Find answers to the most common SASSA grant questions about applications, payments, status meanings, eligibility, appeals, and banking.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "2.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

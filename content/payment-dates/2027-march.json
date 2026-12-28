@@ -1,0 +1,228 @@
+{
+  "id": "payment-dates-2027-march",
+  "slug": "/payment-dates/2027-march",
+  "classification": "payment-date",
+  "title": "SASSA Payment Dates March 2027 (Confirmed Schedule)",
+  "description": "SASSA March 2027 payment dates: Older Persons 2 March, Disability 3 March, Children's grants 4 March. The last month in the published 2026/2027 schedule.",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
+  "version": "1.0.0",
+  "status": "published",
+  "author": {
+    "name": "Lucky Cungwa",
+    "role": "Editor",
+    "credentials": "Dates checked against the Department of Social Development's published 2026/2027 payment schedule.",
+    "verified": true
+  },
+  "seo": {
+    "metaTitle": "SASSA Payment Dates March 2027: Confirmed 2, 3, 4 March",
+    "metaDescription": "SASSA pays March 2027 grants on 2 March (Older Persons), 3 March (Disability) and 4 March (Children's grants). Confirmed dates and what happens in April.",
+    "keywords": [
+      "sassa payment dates march 2027",
+      "sassa dates for march 2027",
+      "sassa payment dates 2027",
+      "sassa april 2027 payment dates"
+    ]
+  },
+  "contentBlocks": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "SASSA payment dates for March 2027",
+      "description": "Confirmed dates: Older Persons on Tuesday 2 March, Disability on Wednesday 3 March and Children's grants on Thursday 4 March 2027.",
+      "readingTime": "5 min read",
+      "lastUpdated": "2026-12-27",
+      "cta": {
+        "label": "See all payment dates",
+        "href": "/payment-dates"
+      },
+      "secondaryCta": {
+        "label": "Check your SRD status",
+        "href": "/grants/srd-r370-grant/status-check"
+      }
+    },
+    {
+      "id": "intro",
+      "type": "paragraph",
+      "text": "March 2027 is the last month covered by the published 2026/2027 schedule. Older Persons grants are paid on Tuesday 2 March, Disability grants on Wednesday 3 March and Children's grants on Thursday 4 March. The April 2027 dates are published separately, so do not assume March dates repeat automatically.",
+      "links": [
+        {
+          "text": "February 2027 dates",
+          "href": "/payment-dates/2027-february"
+        }
+      ]
+    },
+    {
+      "id": "date-table-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "March 2027 payment dates"
+    },
+    {
+      "id": "dates-table",
+      "type": "table",
+      "caption": "SASSA payment dates for March 2027, confirmed on 20 March 2026",
+      "headers": [
+        "Grant type",
+        "Payment date",
+        "Day",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Older Persons Grant (Pension)",
+          "2 March 2027",
+          "Tuesday",
+          "Confirmed"
+        ],
+        [
+          "Disability Grant",
+          "3 March 2027",
+          "Wednesday",
+          "Confirmed"
+        ],
+        [
+          "Children's Grants (CSG, Foster Care, CDG)",
+          "4 March 2027",
+          "Thursday",
+          "Confirmed"
+        ],
+        [
+          "Social Relief of Distress (SRD R370)",
+          "Not yet announced",
+          "Month-end batches",
+          "Not announced — check the SRD portal"
+        ]
+      ]
+    },
+    {
+      "id": "april-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "What happens after March 2027"
+    },
+    {
+      "id": "april-p",
+      "type": "paragraph",
+      "text": "The new financial year starts on 1 April 2027. That is the month when any increase announced in the February Budget normally takes effect, and when the April dates are published. This page will list the new schedule and the new amounts once they are official. Until then, treat any April 2027 date or amount you see on social media as unconfirmed.",
+      "links": [
+        {
+          "text": "SASSA grant amounts",
+          "href": "/guides/sassa-grant-amounts"
+        }
+      ]
+    },
+    {
+      "id": "march-callout",
+      "type": "callout",
+      "intent": "info",
+      "title": "Keep the March documents",
+      "text": "If you apply, appeal or answer a review in March, keep the receipt, reference number and a copy of every document you hand in. Most delays in April come from applications that cannot be traced because the receipt was lost."
+    },
+    {
+      "id": "srd-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "SRD R370 in March 2027"
+    },
+    {
+      "id": "srd-p",
+      "type": "paragraph",
+      "text": "SRD R370 continues in month-end batches. SASSA has not published the March 2027 batch dates, so your own pay day will appear in the official SRD portal against your ID number. SRD is also reviewed every month: if your income or bank details change, report the change in the portal so the payment is not suspended.",
+      "links": [
+        {
+          "text": "SRD monthly review",
+          "href": "/grants/srd-r370-grant/monthly-review"
+        }
+      ]
+    },
+    {
+      "id": "faq-block",
+      "type": "faq",
+      "title": "March 2027 questions",
+      "faqs": [
+        {
+          "question": "What are the SASSA payment dates for March 2027?",
+          "answer": "Older Persons grants on Tuesday 2 March 2027, Disability grants on Wednesday 3 March and Children's grants on Thursday 4 March."
+        },
+        {
+          "question": "Are the April 2027 payment dates available?",
+          "answer": "Not yet. March is the last month in the published 2026/2027 schedule. April 2027 dates are published separately, usually before the end of March."
+        },
+        {
+          "question": "When is SRD R370 paid in March 2027?",
+          "answer": "SASSA has not announced the March 2027 SRD batches. SRD pays in month-end batches, and your personal pay day appears in the official SRD portal."
+        },
+        {
+          "question": "Does the SRD grant continue in 2027?",
+          "answer": "SRD R370 is paid at the current rate while the programme continues. Check the official SRD portal and SASSA announcements for any change to the grant before you plan around it."
+        }
+      ]
+    },
+    {
+      "id": "sources-block",
+      "type": "sources",
+      "title": "Sources & verification",
+      "note": "March 2027 dates were checked against the Department of Social Development's published 2026/2027 payment schedule. Amounts were checked against the April 2026 increase. The April 2027 schedule and any 2027/28 increase were not published when this page was reviewed on 27 December 2026.",
+      "sources": [
+        {
+          "label": "Department of Social Development — SASSA confirms 2026/2027 Social Grant Payment Schedule and Increases",
+          "url": "https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-sassa-confirms-2026-2027-social-grant-payment-schedule-and-increases"
+        },
+        {
+          "label": "SASSA official website",
+          "url": "https://www.sassa.gov.za"
+        },
+        {
+          "label": "SASSA official SRD portal",
+          "url": "https://srd.sassa.gov.za"
+        }
+      ]
+    },
+    {
+      "id": "related-pages-2027mar",
+      "type": "link-grid",
+      "title": "Related pages",
+      "links": [
+        {
+          "title": "All SASSA payment dates",
+          "href": "/payment-dates",
+          "description": "The full schedule, including 2027 dates"
+        },
+        {
+          "title": "February 2027 payment dates",
+          "href": "/payment-dates/2027-february",
+          "description": "The previous pay cycle"
+        },
+        {
+          "title": "January 2027 payment dates",
+          "href": "/payment-dates/2027-january",
+          "description": "The start of the 2027 pay cycle"
+        },
+        {
+          "title": "SRD monthly review",
+          "href": "/grants/srd-r370-grant/monthly-review",
+          "description": "How the monthly check works"
+        }
+      ]
+    }
+  ],
+  "relatedPages": [
+    {
+      "title": "All Payment Dates",
+      "slug": "/payment-dates"
+    },
+    {
+      "title": "February 2027",
+      "slug": "/payment-dates/2027-february"
+    },
+    {
+      "title": "January 2027",
+      "slug": "/payment-dates/2027-january"
+    },
+    {
+      "title": "SRD Monthly Review",
+      "slug": "/grants/srd-r370-grant/monthly-review"
+    }
+  ]
+}

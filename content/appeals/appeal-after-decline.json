@@ -2,14 +2,16 @@
   "id": "appeal-after-decline",
   "slug": "/appeals/appeal-after-decline",
   "classification": "appeal-guide",
+  "contentStandard": "legal",
   "title": "How to Appeal a SASSA Grant After Initial Decline",
   "description": "Step-by-step guide to appealing a SASSA grant after receiving an initial decline. Covers every step from receiving your decline notification to receiving the tribunal ruling.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

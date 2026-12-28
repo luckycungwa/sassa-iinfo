@@ -1,0 +1,301 @@
+{
+  "id": "payment-dates-2027-january",
+  "slug": "/payment-dates/2027-january",
+  "classification": "payment-date",
+  "title": "SASSA Payment Dates January 2027 (Confirmed Schedule)",
+  "description": "SASSA January 2027 payment dates: Older Persons 5 January, Disability 6 January, Children's grants 7 January. Amounts, office reopening and SRD R370 information.",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
+  "version": "1.0.0",
+  "status": "published",
+  "author": {
+    "name": "Lucky Cungwa",
+    "role": "Editor",
+    "credentials": "Dates checked against the Department of Social Development's published 2026/2027 payment schedule.",
+    "verified": true
+  },
+  "seo": {
+    "metaTitle": "SASSA Payment Dates January 2027: Confirmed 5, 6, 7 January",
+    "metaDescription": "SASSA pays January 2027 grants on 5 January (Older Persons), 6 January (Disability) and 7 January (Children's grants). Confirmed dates, amounts and SRD R370 checks.",
+    "keywords": [
+      "sassa payment dates 2027",
+      "sassa payment dates january 2027",
+      "sassa january 2027 payment dates",
+      "sassa dates for january 2027",
+      "srd r370 january 2027 payment date"
+    ]
+  },
+  "contentBlocks": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "title": "SASSA payment dates for January 2027",
+      "description": "Confirmed dates from the published 2026/2027 schedule: Older Persons on Tuesday 5 January, Disability on Wednesday 6 January and Children's grants on Thursday 7 January 2027.",
+      "readingTime": "6 min read",
+      "lastUpdated": "2026-12-27",
+      "cta": {
+        "label": "See all payment dates",
+        "href": "/payment-dates"
+      },
+      "secondaryCta": {
+        "label": "Check your SRD status",
+        "href": "/grants/srd-r370-grant/status-check"
+      }
+    },
+    {
+      "id": "confirmed-callout",
+      "type": "callout",
+      "intent": "success",
+      "title": "These are published dates, not predictions",
+      "text": "January, February and March 2027 dates come from the 2026/2027 social grant payment schedule that National Treasury approved on 20 March 2026 and the Department of Social Development published. SASSA pays the regular grants over the first three days of the month. Only the SRD R370 batch window is still unannounced."
+    },
+    {
+      "id": "intro",
+      "type": "paragraph",
+      "text": "December 2026 payments were made on 2, 3 and 4 December, so January 2027 arrives after a long gap. SASSA pays the January cycle on Tuesday 5 January for Older Persons grants, Wednesday 6 January for Disability grants and Thursday 7 January for Children's grants. The exact day your money shows depends on your payment method: bank transfers usually reflect on the pay date, while retail cash collection can take one more working day.",
+      "links": [
+        {
+          "text": "SASSA payment methods",
+          "href": "/banking/payment-methods"
+        },
+        {
+          "text": "approved status: what happens next",
+          "href": "/status/approved"
+        }
+      ]
+    },
+    {
+      "id": "date-table-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "January 2027 payment dates"
+    },
+    {
+      "id": "dates-table",
+      "type": "table",
+      "caption": "SASSA payment dates for January 2027, confirmed on 20 March 2026",
+      "headers": [
+        "Grant type",
+        "Payment date",
+        "Day",
+        "Status"
+      ],
+      "rows": [
+        [
+          "Older Persons Grant (Pension)",
+          "5 January 2027",
+          "Tuesday",
+          "Confirmed"
+        ],
+        [
+          "Disability Grant",
+          "6 January 2027",
+          "Wednesday",
+          "Confirmed"
+        ],
+        [
+          "Children's Grants (CSG, Foster Care, CDG)",
+          "7 January 2027",
+          "Thursday",
+          "Confirmed"
+        ],
+        [
+          "Social Relief of Distress (SRD R370)",
+          "Not yet announced",
+          "Month-end batches",
+          "Not announced — check the SRD portal"
+        ]
+      ]
+    },
+    {
+      "id": "amounts-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "How much is paid in January 2027"
+    },
+    {
+      "id": "amounts-p",
+      "type": "paragraph",
+      "text": "No new grant increase has been announced for January 2027. The amounts that started in April 2026 are still in force: R2,400 for the Older Persons Grant (R2,420 for people aged 75 and older), R2,400 for the Disability Grant and the Care Dependency Grant, R2,420 for the War Veterans Grant, R1,300 for the Foster Child Grant, R580 for the Child Support Grant and R580 for Grant-in-Aid. The SRD grant stays at R370.",
+      "links": [
+        {
+          "text": "full list of grant amounts",
+          "href": "/guides/sassa-grant-amounts"
+        }
+      ]
+    },
+    {
+      "id": "increase-callout",
+      "type": "callout",
+      "intent": "warning",
+      "title": "Ignore posts that promise a January increase",
+      "text": "Any message claiming a confirmed 2027 increase, a festive bonus or a double payout is not from SASSA. Increases are announced in the February Budget Speech and normally start in April. SASSA never asks for a fee, your PIN or your ID number to release a grant."
+    },
+    {
+      "id": "srd-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "SRD R370 in January 2027"
+    },
+    {
+      "id": "srd-p",
+      "type": "paragraph",
+      "text": "SRD R370 does not follow the permanent-grant days. It is paid in month-end batches, and SASSA has not yet published the January 2027 batch dates. Your own pay day is shown against your ID number in the official SRD portal. If your status says approved but no date appears, the payment is usually still in the queue: check again after the first week of February before you escalate.",
+      "links": [
+        {
+          "text": "SRD R370 grant guide",
+          "href": "/grants/srd-r370-grant"
+        },
+        {
+          "text": "SRD payment methods",
+          "href": "/grants/srd-r370-grant/payment-methods"
+        }
+      ]
+    },
+    {
+      "id": "offices-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "SASSA offices reopen on 4 January 2027"
+    },
+    {
+      "id": "offices-p",
+      "type": "paragraph",
+      "text": "SASSA offices closed nationwide on 28 December 2026 for the festive season and reopen on Monday 4 January 2027. The closure does not stop grant payments. If you need to fix bank details, answer a review notice or submit a missing document, do it in the first days of January, before the pay week starts. Queues in the first week of January are the longest of the year.",
+      "links": [
+        {
+          "text": "update your bank details",
+          "href": "/banking/update-bank-details"
+        }
+      ]
+    },
+    {
+      "id": "checklist-heading",
+      "type": "heading",
+      "level": 2,
+      "text": "A short checklist before 5 January"
+    },
+    {
+      "id": "checklist",
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Confirm your status in the official SRD portal or at your SASSA office. This site cannot look up an individual record.",
+        "Check that your bank account is still open and in your own name. A closed account is the most common reason a payment fails.",
+        "If you changed your phone number, update it so you can receive payment messages.",
+        "Plan to collect on the second or third day of the pay week if you use a retail pay point.",
+        "Keep your card and PIN private. No SASSA official will ask for your PIN."
+      ]
+    },
+    {
+      "id": "faq-block",
+      "type": "faq",
+      "title": "January 2027 questions",
+      "faqs": [
+        {
+          "question": "What are the SASSA payment dates for January 2027?",
+          "answer": "Older Persons grants are paid on Tuesday 5 January 2027, Disability grants on Wednesday 6 January and Children's grants on Thursday 7 January. The dates come from the published 2026/2027 schedule."
+        },
+        {
+          "question": "Is there a grant increase in January 2027?",
+          "answer": "No increase has been announced. The April 2026 amounts remain in force. Any 2027/28 increase is announced in the February 2027 Budget Speech and normally starts in April."
+        },
+        {
+          "question": "When is SRD R370 paid in January 2027?",
+          "answer": "SASSA has not published the January 2027 SRD batch dates yet. SRD is paid in month-end batches and your own pay day appears against your ID number in the official SRD portal."
+        },
+        {
+          "question": "Why is the gap between December and January payments longer?",
+          "answer": "December 2026 grants were paid on 2, 3 and 4 December, and the January cycle starts on 5 January. That is a gap of about 34 days, so plan your December spending to cover the full period."
+        },
+        {
+          "question": "Are SASSA offices open in the first week of January 2027?",
+          "answer": "Yes. Offices closed on 28 December 2026 and reopen on Monday 4 January 2027. The pay week that follows is the busiest of the year, so arrive early or use the official online channels."
+        }
+      ]
+    },
+    {
+      "id": "sources-block",
+      "type": "sources",
+      "title": "Sources & verification",
+      "note": "January 2027 dates were checked against the Department of Social Development's published 2026/2027 social grant payment schedule, approved by National Treasury on 20 March 2026. Grant amounts were checked against the April 2026 increase. The SRD R370 batch window for January 2027 has not been announced. Page reviewed 27 December 2026.",
+      "sources": [
+        {
+          "label": "Department of Social Development — SASSA confirms 2026/2027 Social Grant Payment Schedule and Increases",
+          "url": "https://www.dsd.gov.za/index.php/latest-news/21-latest-news/680-sassa-confirms-2026-2027-social-grant-payment-schedule-and-increases"
+        },
+        {
+          "label": "SASSA official website",
+          "url": "https://www.sassa.gov.za"
+        },
+        {
+          "label": "SASSA official SRD portal",
+          "url": "https://srd.sassa.gov.za"
+        }
+      ]
+    },
+    {
+      "id": "related-pages-2027jan",
+      "type": "link-grid",
+      "title": "Related pages",
+      "links": [
+        {
+          "title": "All SASSA payment dates",
+          "href": "/payment-dates",
+          "description": "The full schedule, including 2027 dates"
+        },
+        {
+          "title": "December 2026 payment dates",
+          "href": "/payment-dates/2026-december",
+          "description": "The previous pay cycle"
+        },
+        {
+          "title": "February 2027 payment dates",
+          "href": "/payment-dates/2027-february",
+          "description": "The next cycle after January"
+        },
+        {
+          "title": "SRD R370 status check",
+          "href": "/grants/srd-r370-grant/status-check",
+          "description": "What your SRD status means"
+        },
+        {
+          "title": "Payment not reflecting",
+          "href": "/banking/payment-not-reflecting",
+          "description": "What to check when money does not arrive"
+        },
+        {
+          "title": "SASSA grant amounts",
+          "href": "/guides/sassa-grant-amounts",
+          "description": "Every current grant value"
+        }
+      ]
+    }
+  ],
+  "relatedPages": [
+    {
+      "title": "All Payment Dates",
+      "slug": "/payment-dates"
+    },
+    {
+      "title": "December 2026",
+      "slug": "/payment-dates/2026-december"
+    },
+    {
+      "title": "February 2027",
+      "slug": "/payment-dates/2027-february"
+    },
+    {
+      "title": "SRD R370 Grant",
+      "slug": "/grants/srd-r370-grant"
+    },
+    {
+      "title": "Approved Status",
+      "slug": "/status/approved"
+    },
+    {
+      "title": "Payment Not Reflecting",
+      "slug": "/banking/payment-not-reflecting"
+    }
+  ]
+}

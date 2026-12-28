@@ -5,11 +5,12 @@
   "title": "Disability Grant Eligibility and Medical Vetting Guide",
   "description": "Complete guide for disabled South Africans seeking financial assistance through the SASSA Disability Grant. Medical evaluation, application steps, and required documents.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "2.1.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

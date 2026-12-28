@@ -1,25 +1,28 @@
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
-import { Mail, ExternalLink, MapPin } from "lucide-react";
-import { contactPageSchema, webpageSchema, breadcrumbSchema } from "@/lib/json-ld";
+import { Mail, ExternalLink, MapPin, Phone, MessageCircle, Clock, Building2 } from "lucide-react";
+import { contactPageSchema, webpageSchema, breadcrumbSchema, organizationSchema } from "@/lib/json-ld";
+import { PUBLISHER_CONTACT } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Contact Us | SASSA Grant Hub",
   description:
-    "Contact the SASSA Grant Hub team about corrections or content questions. For official SASSA services, use srd.sassa.gov.za or your nearest office.",
+    "Contact the SASSA Grant Hub editor about corrections or content questions. Phone, WhatsApp, email and business hours, plus the official SASSA channels.",
   path: "/contact",
   absoluteTitle: true,
 });
 
 export default function ContactPage() {
-  const pageSchema = webpageSchema("Contact Us | SASSA Grant Hub", "Contact the SASSA Grant Hub team. Official SASSA services at srd.sassa.gov.za.", "/contact");
+  const pageSchema = webpageSchema("Contact Us | SASSA Grant Hub", "Contact the SASSA Grant Hub editor. Phone, WhatsApp and email details, plus the official SASSA services.", "/contact");
   const contactSchema = contactPageSchema();
+  const organization = organizationSchema();
   const breadcrumb = breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Contact", url: "/contact" }]);
 
   return (
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <section className="bg-yellow py-20 md:py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -28,7 +31,7 @@ export default function ContactPage() {
             Get in touch
           </h1>
           <p className="text-[21px] text-accent-foreground/85 mt-4 max-w-xl leading-relaxed">
-            Corrections, content questions and site feedback are welcome — use the email address below.
+            Corrections, content questions and site feedback are welcome. Use the phone, WhatsApp or email details below.
           </p>
         </div>
       </section>
@@ -37,26 +40,62 @@ export default function ContactPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
             <div>
-              <h2 className="text-[29px] font-black text-carbon leading-[1.1] tracking-[-0.007em]">Website inquiries</h2>
+              <h2 className="text-[29px] font-black text-carbon leading-[1.1] tracking-[-0.007em]">Who publishes this site</h2>
               <p className="text-base text-body leading-relaxed mt-4">
-                This contact page is for inquiries about the SASSA Grant Hub website itself — content suggestions,
-                corrections, technical issues, or general questions about our resource.
+                SASSA Grant Hub is an independent website. It is published by {PUBLISHER_CONTACT.legalName} in{" "}
+                {PUBLISHER_CONTACT.city}, {PUBLISHER_CONTACT.countryName}. The editor is Lucky Cungwa. See the{" "}
+                <Link href="/about/lucky-cungwa" className="text-violet font-bold hover:underline">
+                  editor page
+                </Link>{" "}
+                for how content is written and checked.
               </p>
               <p className="text-base text-body leading-relaxed mt-3">
-                For official SASSA services — checking your grant status, applying for grants, updating personal
-                details, or lodging appeals — please use the official SASSA channels listed on this page.
+                This page is for questions about the website itself: content suggestions, corrections, technical
+                issues or general questions. For official SASSA services, use the official channels listed on this page.
               </p>
+
               <div className="space-y-2 mt-6">
-                <a href="mailto:44tagstudios@gmail.com" className="flex items-center gap-4 card p-4 hover:bg-yellow/30 transition group">
+                <a href={`tel:${PUBLISHER_CONTACT.phone.replace(/\s/g, "")}`} className="flex items-center gap-4 card p-4 hover:bg-yellow/30 transition group">
+                  <Phone className="w-5 h-5 text-violet shrink-0" />
+                  <div>
+                    <p className="text-sm font-bold text-carbon">Phone the publisher</p>
+                    <p className="text-xs text-ash">{PUBLISHER_CONTACT.phoneDisplay}</p>
+                  </div>
+                </a>
+                <a href={PUBLISHER_CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 card p-4 hover:bg-yellow/30 transition group">
+                  <MessageCircle className="w-5 h-5 text-violet shrink-0" />
+                  <div>
+                    <p className="text-sm font-bold text-carbon">WhatsApp</p>
+                    <p className="text-xs text-ash">{PUBLISHER_CONTACT.phoneDisplay} (fastest during working hours)</p>
+                  </div>
+                </a>
+                <a href={`mailto:${PUBLISHER_CONTACT.email}`} className="flex items-center gap-4 card p-4 hover:bg-yellow/30 transition group">
                   <Mail className="w-5 h-5 text-violet shrink-0" />
                   <div>
                     <p className="text-sm font-bold text-carbon">Email the editor</p>
-                    <p className="text-xs text-ash">44tagstudios@gmail.com</p>
+                    <p className="text-xs text-ash">{PUBLISHER_CONTACT.email}</p>
                   </div>
                 </a>
+                <div className="flex items-center gap-4 card p-4">
+                  <Building2 className="w-5 h-5 text-violet shrink-0" />
+                  <div>
+                    <p className="text-sm font-bold text-carbon">Publisher</p>
+                    <p className="text-xs text-ash">
+                      {PUBLISHER_CONTACT.legalName}, {PUBLISHER_CONTACT.city}, {PUBLISHER_CONTACT.countryName}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-4 card p-4">
+                  <Clock className="w-5 h-5 text-violet shrink-0" />
+                  <div>
+                    <p className="text-sm font-bold text-carbon">Working hours</p>
+                    <p className="text-xs text-ash">{PUBLISHER_CONTACT.hours}</p>
+                  </div>
+                </div>
               </div>
+
               <p className="text-xs text-ash mt-3">
-                We aim to acknowledge a specific factual correction within two working days.
+                {PUBLISHER_CONTACT.responseTime} We aim to acknowledge a specific factual correction within two working days.
               </p>
               <div className="card p-5 mt-6">
                 <p className="text-sm text-body italic">
@@ -101,6 +140,8 @@ export default function ContactPage() {
             <Link href="/" className="text-accent font-bold hover:underline">Return to homepage</Link>
             <span className="text-white/30 mx-3">|</span>
             <Link href="/about" className="text-accent font-bold hover:underline">About this guide</Link>
+            <span className="text-white/30 mx-3">|</span>
+            <Link href="/editorial-policy" className="text-accent font-bold hover:underline">Editorial policy</Link>
           </p>
         </div>
       </section>

@@ -9,6 +9,8 @@ import { cn } from "@/lib/utils";
 import ThemeProvider from "@/components/ThemeProvider";
 import ToastProvider from "@/components/ToastProvider";
 import TopNavbar from "@/components/TopNavbar";
+import ConsentBanner from "@/components/ConsentBanner";
+import ConsentSettings from "@/components/ConsentSettings";
 import NavigationProgress from "@/components/NavigationProgress";
 import { PAYMENT_DATA_UPDATED } from "@/lib/data/paymentDates";
 
@@ -30,7 +32,7 @@ const adsenseId = process.env.NEXT_PUBLIC_ADSENSE_ID;
 
 export const metadata: Metadata = {
   title: {
-    default: 'SASSA Grant Hub 2026 — Grant Status, Payment Dates & Appeals',
+    default: 'SASSA Grant Hub — Grant Status, Payment Dates & Appeals',
     template: '%s | SASSA Grant Hub',
   },
   description: SITE_DESCRIPTION,
@@ -54,7 +56,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_ZA',
     siteName: SITE_NAME,
-    title: 'SASSA Grant Hub 2026 — Grant Status, Payment Dates & Appeals',
+    title: 'SASSA Grant Hub — Grant Status, Payment Dates & Appeals',
     description: SITE_DESCRIPTION,
     url: siteUrl,
     images: [{
@@ -66,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SASSA Grant Hub 2026 — Grant Status, Payment Dates & Appeals',
+    title: 'SASSA Grant Hub — Grant Status, Payment Dates & Appeals',
     description: SITE_DESCRIPTION,
     images: ['/og-image.png'],
   },
@@ -139,6 +141,7 @@ export default function SiteLayout({
     <html lang={htmlLang} className={cn(manrope.variable, jetbrains.variable)} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem("sassa-theme");var d=t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d){document.documentElement.classList.add("dark")}var m=document.getElementById("theme-color-meta");if(m){m.setAttribute("content",d?"#0c1725":"#f4f7f9")}}catch(e){}})()` }} />
+        <script dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{var c=localStorage.getItem('sassa-consent-v1');if(c==='granted'||c==='denied'){document.documentElement.classList.add('consent-decided')}if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'})}}catch(e){}` }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <meta name="theme-color" content="#f4f7f9" id="theme-color-meta" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -146,6 +149,7 @@ export default function SiteLayout({
       <body className="font-display antialiased" suppressHydrationWarning>
           <ThemeProvider>
             <NavigationProgress />
+            <ConsentBanner />
             <div className="relative min-h-screen flex flex-col bg-background text-foreground overflow-x-hidden">
               <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-violet focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:font-bold focus:text-sm">
                 Skip to content
@@ -167,7 +171,7 @@ export default function SiteLayout({
                         <span className="text-sm font-black text-carbon">SASSA Grant Hub</span>
                       </Link>
                       <p className="text-sm leading-relaxed text-carbon">
-                        {SITE_TAGLINE} Check your SASSA status, view the 2026 payment schedule, and fix declined applications.
+                        {SITE_TAGLINE} Check your SASSA status, view the 2027 payment schedule, and fix declined applications.
                       </p>
                       <p className="text-xs leading-relaxed text-muted-foreground">
                         Not affiliated with SASSA or the South African government. We do not process applications or check individual records.
@@ -204,7 +208,7 @@ export default function SiteLayout({
                     <div className="space-y-3">
                       <p className="text-xs font-bold text-carbon uppercase tracking-wider">Payment & Help</p>
                       <nav className="space-y-1.5" aria-label="Payments and help">
-                        <Link href="/payment-dates" className="block text-sm text-muted-foreground hover:text-violet transition">Payment Dates 2026</Link>
+                        <Link href="/payment-dates" className="block text-sm text-muted-foreground hover:text-violet transition">Payment Dates 2027</Link>
                         <Link href="/payment-dates/2026-november" className="block text-sm text-muted-foreground hover:text-violet transition">November 2026 Dates</Link>
                         <Link href="/payment-dates/2026-december" className="block text-sm text-muted-foreground hover:text-violet transition">December 2026 Dates</Link>
                         <Link href="/banking" className="block text-sm text-muted-foreground hover:text-violet transition">Banking Details</Link>
@@ -239,6 +243,7 @@ export default function SiteLayout({
                     <p className="text-xs text-muted-foreground">
                       &copy; {new Date().getFullYear()} {SITE_NAME}. Built by Lucky Cungwa / {SITE_OPERATOR}.
                     </p>
+                    <ConsentSettings />
                     <p className="text-xs text-muted-foreground">
                       Independent information. Official services:{" "}
                       <a href={OFFICIAL_LINKS.srd} target="_blank" rel="noopener noreferrer" className="font-bold text-violet hover:underline">srd.sassa.gov.za</a>

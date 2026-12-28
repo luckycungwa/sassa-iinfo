@@ -5,11 +5,12 @@
   "title": "SASSA Grants for Caregivers — Grant-in-Aid, Child Support & More",
   "description": "Complete guide for caregivers in South Africa. Learn about the Grant-in-Aid, Child Support Grant, and other SASSA grants available to those caring for children, the elderly, or disabled family members.",
   "lastUpdated": "2026-08-25",
+  "lastReviewed": "2026-12-27",
   "version": "2.1.0",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {

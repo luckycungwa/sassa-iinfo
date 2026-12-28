@@ -5,13 +5,13 @@
   "title": "Child Support Grant Payment Dates 2026",
   "description": "Every confirmed SASSA Child Support Grant payment date for 2026, including the children's payment day, how the third payment date in the cycle works, and what to do when a payment is late.",
   "lastUpdated": "2026-10-20",
-  "lastReviewed": "2026-10-20",
+  "lastReviewed": "2026-12-27",
   "version": "1.0.0",
   "readingTime": "6 min read",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {
@@ -140,6 +140,21 @@
           "December 2026",
           "4 December 2026",
           "Paid"
+        ],
+        [
+          "January 2027",
+          "7 January 2027",
+          "Confirmed"
+        ],
+        [
+          "February 2027",
+          "4 February 2027",
+          "Confirmed"
+        ],
+        [
+          "March 2027",
+          "4 March 2027",
+          "Confirmed"
         ]
       ],
       "caption": "SASSA Child Support Grant payment dates for 2026"

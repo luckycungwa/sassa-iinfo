@@ -1,0 +1,302 @@
+{
+  "id": "sassa-grant-increase-2027",
+  "slug": "/news/sassa-grant-increase-2027",
+  "classification": "news-article",
+  "title": "SASSA Grant Increase 2027: What Is Confirmed So Far",
+  "description": "No SASSA grant increase for 2027 has been announced. See the amounts paid now, when an increase is normally announced and paid, and how this page is updated.",
+  "lastUpdated": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "lastReviewed": "2026-12-27",
+  "topics": [
+    "Policy & amounts"
+  ],
+  "version": "1.0.0",
+  "status": "published",
+  "author": {
+    "name": "Lucky Cungwa",
+    "role": "Editor",
+    "credentials": "Amounts and means-test limits checked against SASSA and National Treasury figures for 2026/27.",
+    "verified": true
+  },
+  "seo": {
+    "metaTitle": "SASSA Grant Increase 2027: Confirmed Amounts and Dates",
+    "metaDescription": "No 2027 SASSA increase is announced yet. See what each grant pays now, when the increase is normally announced and paid, and the 2026/27 means-test limits.",
+    "keywords": [
+      "sassa grant increase 2027",
+      "sassa increase 2027",
+      "sassa grant amounts 2027",
+      "will sassa increase in april 2027",
+      "sassa budget 2027",
+      "social grant increase"
+    ]
+  },
+  "contentBlocks": [
+    {
+      "id": "hero-1",
+      "type": "hero",
+      "title": "SASSA Grant Increase 2027: What Is Confirmed So Far",
+      "description": "No increase for 2027 has been announced. This page shows the amounts paid now, when an increase is normally announced and paid, and how we update it.",
+      "readingTime": "5 min read",
+      "lastUpdated": "2026-12-27",
+      "cta": {
+        "label": "See the payment dates",
+        "href": "/payment-dates"
+      },
+      "secondaryCta": {
+        "label": "Check current grant amounts",
+        "href": "/guides/sassa-grant-amounts"
+      }
+    },
+    {
+      "id": "answer-callout",
+      "type": "callout",
+      "intent": "warning",
+      "title": "Short answer: no 2027 increase is announced yet",
+      "text": "On 27 December 2026 there is no published increase for the 2027/28 year. The National Budget, which sets grant increases, is presented in February 2027. Social grant increases normally start on 1 April. Until an official announcement, every amount on this page is the amount that applies now. Anyone who tells you a 2027 increase figure is guessing, unless they quote an official statement."
+    },
+    {
+      "id": "intro",
+      "type": "paragraph",
+      "text": "Many readers ask the same question at this time of year: will grants go up in 2027, and by how much? The honest answer is that nobody knows the figure yet, because the Budget has not been presented. This page tracks the question. It lists the amounts in force, explains the process that sets an increase, and says what we will add here once an official figure exists.",
+      "links": [
+        {
+          "text": "SASSA grant amounts",
+          "href": "/guides/sassa-grant-amounts"
+        },
+        {
+          "text": "SRD R370 grant",
+          "href": "/grants/srd-r370-grant"
+        }
+      ]
+    },
+    {
+      "id": "h-current",
+      "type": "heading",
+      "level": 2,
+      "text": "Amounts in force now"
+    },
+    {
+      "id": "amounts-table",
+      "type": "table",
+      "caption": "Monthly SASSA amounts in force on 27 December 2026, effective from April 2026, with the Foster Care Grant change from 1 October 2026",
+      "headers": [
+        "Grant",
+        "Amount a month",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Older Person Grant",
+          "R2,400",
+          "R2,420 from age 75"
+        ],
+        [
+          "Disability Grant",
+          "R2,400",
+          "Temporary or permanent"
+        ],
+        [
+          "War Veterans Grant",
+          "R2,420",
+          ""
+        ],
+        [
+          "Child Support Grant",
+          "R580",
+          "Per child"
+        ],
+        [
+          "Foster Care Grant",
+          "R1,300",
+          "Rose from R1,290 on 1 October 2026"
+        ],
+        [
+          "Care Dependency Grant",
+          "R2,400",
+          "For a child with a severe disability"
+        ],
+        [
+          "Grant-in-Aid",
+          "R580",
+          "Top-up to a primary grant"
+        ],
+        [
+          "SRD R370",
+          "R370",
+          "Assessed month by month"
+        ]
+      ]
+    },
+    {
+      "id": "h-process",
+      "type": "heading",
+      "level": 2,
+      "text": "How an increase is decided and paid"
+    },
+    {
+      "id": "process",
+      "type": "steps",
+      "steps": [
+        {
+          "title": "The Budget sets the money",
+          "description": "The Minister of Finance presents the National Budget, normally in February. It sets the money for social grants for the next year. The amounts come from the Department of Social Development's vote."
+        },
+        {
+          "title": "The Department of Social Development confirms the amounts",
+          "description": "After the Budget, the department and SASSA publish the new grant amounts and the date they start. This is the statement to watch."
+        },
+        {
+          "title": "The increase starts on 1 April",
+          "description": "Social grant increases normally start on 1 April, the first day of the financial year. The first payment at the new amount is the April payment."
+        },
+        {
+          "title": "SASSA loads the new amount on your grant",
+          "description": "You do not apply for an increase. SASSA pays the new amount to everyone who already receives the grant. If your grant is approved after 1 April, SASSA pays the amount in force on the day you qualify."
+        }
+      ]
+    },
+    {
+      "id": "h-not-known",
+      "type": "heading",
+      "level": 3,
+      "text": "What is not known yet"
+    },
+    {
+      "id": "unknown-list",
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "The rand amount of any 2027 increase.",
+        "The exact date in April 2027 that a new amount would start.",
+        "Whether every grant gets the same rand increase. In past years the grants did not all move by the same amount.",
+        "Any change to the SRD R370 amount, which is reviewed separately from the permanent grants."
+      ]
+    },
+    {
+      "id": "means-test",
+      "type": "callout",
+      "intent": "info",
+      "title": "An increase does not change the means test",
+      "text": "A higher grant does not raise the income or asset limits. For 2026/27 the limits for the Older Person, Disability and War Veterans grants are R112,200 a year for a single person and R224,400 for a married couple. The asset limits are R1,584,000 and R3,168,000. The Child Support Grant tests caregiver income at R69,600 a year for a single applicant and R139,200 for a married couple. The Care Dependency Grant tests R288,000 and R576,000 a year. SRD uses a R624 a month limit on money paid into your bank account."
+    },
+    {
+      "id": "h-scam",
+      "type": "heading",
+      "level": 3,
+      "text": "Do not pay for an increase"
+    },
+    {
+      "id": "scam-callout",
+      "type": "callout",
+      "intent": "danger",
+      "title": "No one can get you a bigger grant for a fee",
+      "text": "An increase applies to everyone on the grant. There is no form, no agent and no queue that makes yours bigger. SASSA never asks for a fee, a PIN, an OTP or your bank card to raise a grant. If someone sends you a message with a 2027 amount and asks for money or your details, do not answer. Report it to SASSA on 0800 60 10 11."
+    },
+    {
+      "id": "h-updates",
+      "type": "heading",
+      "level": 2,
+      "text": "How this page is updated"
+    },
+    {
+      "id": "update-text",
+      "type": "paragraph",
+      "text": "We check this page when the Budget is presented, when the Department of Social Development publishes the new amounts, and when SASSA pays the first month at a new amount. Each change carries a new date at the top of the page. If a figure is reported before an official statement exists, we say so in the text and do not print it as the new amount."
+    },
+    {
+      "id": "h-faq",
+      "type": "heading",
+      "level": 2,
+      "text": "Common questions"
+    },
+    {
+      "id": "faq-1",
+      "type": "faq",
+      "faqs": [
+        {
+          "question": "Will SASSA grants increase in 2027?",
+          "answer": "An increase is likely, because grants have been adjusted in April for many years. The amount is not announced yet. The National Budget in February 2027 sets it, and the Department of Social Development confirms the figures after that. Do not budget on a figure until you see that announcement."
+        },
+        {
+          "question": "When would a 2027 increase be paid?",
+          "answer": "Social grant increases normally start on 1 April. If the 2027 increase follows the usual pattern, the April 2027 payment is the first one at the new amount. SASSA announces the exact first pay date with the new amounts."
+        },
+        {
+          "question": "Must I apply for the increase?",
+          "answer": "No. SASSA pays the new amount automatically to current beneficiaries. There is no application and no fee. If someone offers to register you for an increase, it is a scam."
+        },
+        {
+          "question": "Will the SRD R370 grant also increase?",
+          "answer": "The SRD amount is decided separately from the permanent grants, and no change has been announced. SRD is assessed month by month. Check your own status on the official SRD portal rather than a social media post."
+        },
+        {
+          "question": "Where is the official announcement published?",
+          "answer": "The Budget is published on treasury.gov.za and gov.za in February. The Department of Social Development publishes the grant amounts on dsd.gov.za, and SASSA publishes them on sassa.gov.za. This page links to those sources and updates when they publish."
+        }
+      ]
+    },
+    {
+      "id": "sources-1",
+      "type": "sources",
+      "note": "Checked on 27 December 2026. Amounts are the 2026/27 figures that apply now.",
+      "sources": [
+        {
+          "label": "National Treasury — National Budget",
+          "url": "https://www.treasury.gov.za/documents/national%20budget/default.aspx",
+          "accessed": "2026-12-27"
+        },
+        {
+          "label": "SASSA — What is a means test? (leaflet, amounts at 1 April 2026)",
+          "url": "https://sassa.gov.za/documents/uploads/sassa_means_test_leaflet.pdf",
+          "accessed": "2026-12-27"
+        },
+        {
+          "label": "Department of Social Development",
+          "url": "https://www.dsd.gov.za/",
+          "accessed": "2026-12-27"
+        },
+        {
+          "label": "SASSA official site",
+          "url": "https://www.sassa.gov.za/",
+          "accessed": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "links-1",
+      "type": "link-grid",
+      "links": [
+        {
+          "title": "SASSA payment dates 2027",
+          "href": "/payment-dates",
+          "description": "Confirmed January to March 2027 dates"
+        },
+        {
+          "title": "Current grant amounts",
+          "href": "/guides/sassa-grant-amounts",
+          "description": "Every grant and what it pays now"
+        },
+        {
+          "title": "Find out what you qualify for",
+          "href": "/eligibility",
+          "description": "Income and asset limits for each grant"
+        },
+        {
+          "title": "How the 2026 increase was announced",
+          "href": "/news/social-grant-increases-2026",
+          "description": "The pattern a 2027 announcement will follow"
+        }
+      ]
+    }
+  ],
+  "relatedPages": [
+    {
+      "title": "SASSA payment dates",
+      "slug": "/payment-dates"
+    },
+    {
+      "title": "SASSA grant amounts",
+      "slug": "/guides/sassa-grant-amounts"
+    }
+  ]
+}

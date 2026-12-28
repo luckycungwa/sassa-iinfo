@@ -42,6 +42,11 @@ export const srdWindows: SrdWindow[] = [
   { monthId: "2026-11", start: "2026-11-23", end: "2026-11-25", display: "23 & 25 Nov 2026" },
   // SASSA scheduled the December 2026 SRD R370 batches for 21-23 December.
   { monthId: "2026-12", start: "2026-12-21", end: "2026-12-23", dayLabel: "21-23 Dec", display: "21-23 Dec 2026" },
+  // 2027 batch dates are not part of the published 2026/2027 permanent-grant
+  // schedule, so they stay unconfirmed until SASSA announces them.
+  { monthId: "2027-01", start: "2027-01-25", end: "2027-01-29", unconfirmed: true, display: "Not yet announced" },
+  { monthId: "2027-02", start: "2027-02-24", end: "2027-02-26", unconfirmed: true, display: "Not yet announced" },
+  { monthId: "2027-03", start: "2027-03-25", end: "2027-03-31", unconfirmed: true, display: "Not yet announced" },
 ];
 
 const windowsById = new Map(srdWindows.map((w) => [w.monthId, w]));

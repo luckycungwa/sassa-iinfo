@@ -2,15 +2,17 @@
   "id": "grant-disability",
   "slug": "/grants/disability-grant",
   "classification": "grant-detail",
+  "contentStandard": "medical",
   "title": "Disability Grant — Complete Guide 2026",
   "description": "Complete guide to the SASSA Disability Grant: R2,400 per month, eligibility criteria, medical assessment walkthrough, required documents, application steps, means test, payment, reviews, and appeal process.",
-  "lastUpdated": "2026-08-25",
+  "lastUpdated": "2026-12-27",
+  "lastReviewed": "2026-12-27",
   "version": "1.1.0",
   "readingTime": "24 min read",
   "status": "published",
   "author": {
-    "name": "SASSA Grant Hub Editorial Team",
-    "role": "Content Editor",
+    "name": "Lucky Cungwa",
+    "role": "Editor",
     "verified": true
   },
   "seo": {
@@ -50,7 +52,7 @@
       "title": "Disability Grant — Complete Guide 2026",
       "description": "Complete guide to the SASSA Disability Grant: R2,400 per month, eligibility criteria, medical assessment walkthrough, means test, required documents, application steps, payment, reviews, and appeal process.",
       "readingTime": "24 min read",
-      "lastUpdated": "2026-08-25",
+      "lastUpdated": "2026-12-27",
       "cta": {
         "label": "Check Eligibility",
         "href": "/eligibility/i-am-disabled"
@@ -296,7 +298,7 @@
         ],
         [
           "Single, earns well above the limit",
-          "About R117,000",
+          "About R169,800",
           "Grant reduced to zero"
         ],
         [
@@ -306,7 +308,7 @@
         ],
         [
           "Married, combined well above the limit",
-          "About R229,200",
+          "About R282,000",
           "Grant reduced to zero"
         ]
       ],
@@ -317,7 +319,7 @@
       "type": "callout",
       "intent": "info",
       "title": "How the Reduction Works",
-      "text": "The grant is reduced by roughly R1 for every R2 that your income is above the limit. For a single person, income at about R112,200/year gives the full grant; at about R117,000/year the grant is gone. For a married couple, the combined limit is about R224,400/year, falling to zero at about R229,200/year. Always declare your true income — under-declaring is fraud and can lead to recovery of paid amounts."
+      "text": "The grant is reduced by roughly R1 for every R2 that your income is above the limit. For a single person, income at about R112,200/year gives the full grant; at about R169,800/year the grant is gone. For a married couple, the combined limit is about R224,400/year, falling to zero at about R282,000/year. Always declare your true income — under-declaring is fraud and can lead to recovery of paid amounts."
     },
     {
       "id": "means-test-assets",
@@ -628,7 +630,7 @@
         {
           "label": "Single income limit",
           "value": "~R112,200/yr",
-          "description": "Full grant below this; reduced to zero at ~R117,000/yr"
+          "description": "Full grant below this; reduced to zero at ~R169,800/yr"
         },
         {
           "label": "Appeal window",
@@ -819,11 +821,11 @@
         },
         {
           "question": "What is the means test for a single person in 2026?",
-          "answer": "For a single person, your annual income should be below about R112,200 (roughly R9,350 per month) to get the full grant, and your assets below about R1,584,000 (your primary home is excluded). Above the income limit the grant is reduced by about R1 for every R2 over, reaching zero at about R117,000 per year."
+          "answer": "For a single person, your annual income should be below about R112,200 (roughly R9,350 per month) to get the full grant, and your assets below about R1,584,000 (your primary home is excluded). Above the income limit the grant is reduced by about R1 for every R2 over, reaching zero at about R169,800 per year."
         },
         {
           "question": "What is the means test for a married couple in 2026?",
-          "answer": "For a married couple, combined annual income should be below about R224,400 (roughly R18,700 per month) and combined assets below about R3,168,000. The grant falls to zero at about R229,200 combined income per year."
+          "answer": "For a married couple, combined annual income should be below about R224,400 (roughly R18,700 per month) and combined assets below about R3,168,000. The grant falls to zero at about R282,000 combined income per year."
         },
         {
           "question": "Is my house counted as an asset?",
