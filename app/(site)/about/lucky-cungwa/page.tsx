@@ -32,7 +32,7 @@ export default function AuthorPage() {
             Lucky Cungwa
           </h1>
           <p className="text-[21px] text-accent-foreground/85 mt-4 max-w-xl leading-relaxed">
-            Editor and founder of SASSA Grant Hub. Every page on this site is researched, written, and reviewed by me.
+            Editor and founder of SASSA Grant Hub. I oversee research, source checks and the final review of published content. Digital tools may support drafting or editing; I remain responsible for checking claims, sources, dates and instructions.
           </p>
         </div>
       </section>

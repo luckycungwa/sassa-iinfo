@@ -30,7 +30,7 @@ export default function PrivacyPage() {
           </div>
           <div>
             <h1 className="text-2xl font-black text-ink tracking-tight">Privacy Policy</h1>
-            <p className="text-sm text-body mt-1">Last updated: 12 November 2026</p>
+            <p className="text-sm text-body mt-1">Last updated: 29 December 2026</p>
           </div>
         </div>
 
@@ -54,10 +54,10 @@ export default function PrivacyPage() {
 
           <Section title="Cookies and Advertising">
             <p>
-              We do not set tracking cookies of our own. This site displays advertising, which may include Google AdSense.
-              AdSense and its partners may set cookies or use similar technologies to serve ads, measure their
-              performance, and — where you have consented — personalise them based on your visits to this and
-              other websites. Where required by law, we request consent before serving personalised advertising.
+              We do not set tracking cookies of our own. If Google AdSense is enabled on this site, Google and its partners may
+              use cookies or similar technologies to serve ads and measure their performance. Where consent is required,
+              personalised advertising is enabled only after you make a choice. You can continue using the site if you
+              decline optional cookies.
             </p>
             <p className="mt-2">
               Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website

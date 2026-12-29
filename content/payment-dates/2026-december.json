@@ -3,10 +3,10 @@
   "slug": "/payment-dates/2026-december",
   "classification": "payment-date",
   "title": "SASSA Payment Dates for December 2026 (Festive Season)",
-  "description": "Confirmed SASSA December 2026 payment dates: Older Persons 2 December, Disability 3 December, Children’s grants 4 December and notified review cases 7 December. The SRD R370 batches are paid from 21 to 23 December 2026. January 2027 dates are confirmed.",
-  "lastUpdated": "2026-12-10",
-  "lastReviewed": "2026-12-10",
-  "version": "2.2.0",
+  "description": "December 2026 SASSA payment dates for permanent grants and the 21–23 December SRD window, with January 2027 dates and festive-season service information.",
+  "lastUpdated": "2026-12-29",
+  "lastReviewed": "2026-12-29",
+  "version": "2.3.0",
   "status": "published",
   "author": {
     "name": "Lucky Cungwa",
@@ -16,7 +16,7 @@
   },
   "seo": {
     "metaTitle": "SASSA December 2026 Payment Dates: Confirmed Schedule",
-    "metaDescription": "Confirmed SASSA December 2026 dates: Older Persons 2 Dec, Disability 3 Dec, Children’s 4 Dec, review cases 7 Dec; SRD R370 payments 21–23 Dec.",
+    "metaDescription": "Confirmed December 2026 SASSA dates for permanent grants and the 21–23 December SRD window, plus January 2027 dates and office closure information.",
     "keywords": [
       "sassa payment dates for december 2026",
       "sassa payment dates december 2026",
@@ -33,9 +33,9 @@
       "id": "hero",
       "type": "hero",
       "title": "SASSA Payment Dates for December 2026: Confirmed",
-      "description": "Confirmed dates: Older Persons on Wednesday 2 December, Disability on Thursday 3 December, Children’s grants on Friday 4 December and notified review cases on Monday 7 December. SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026.",
+      "description": "December 2026 permanent-grant dates and the SRD batch window, with January 2027 dates for reference. The December payment windows have passed; check your own record for any outstanding payment.",
       "readingTime": "7 min read",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-29",
       "cta": {
         "label": "View all SASSA payment dates",
         "href": "/payment-dates"
@@ -125,7 +125,7 @@
     {
       "id": "srd-december-p",
       "type": "paragraph",
-      "text": "SRD R370 follows its own batch schedule and is not paid on the permanent-grant days. The December 2026 SRD batches run from Monday 21 to Wednesday 23 December 2026. Check your status on the official SRD portal before you travel to collect, because the day your money reflects depends on your approved payment method. Bank accounts usually reflect first and retail cash collection can take one extra day.",
+      "text": "The published SRD R370 batch window for December 2026 was 21–23 December. That window has now passed. If your payment has not reflected, check the month and current outcome on the official SRD portal and follow the instructions shown there. Your individual result is more useful than a general batch window.",
       "links": [
         {
           "text": "check your SRD R370 status",
@@ -142,10 +142,10 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "Monday 21 December 2026: first SRD batch for December.",
-        "Tuesday 22 December 2026: second SRD batch.",
-        "Wednesday 23 December 2026: last SRD batch for December.",
-        "If your status still shows pending or approved without a pay date, keep checking the portal. Do not pay anyone to speed up an SRD payment."
+        "Monday 21 December 2026: first scheduled SRD batch.",
+        "Tuesday 22 December 2026: second scheduled SRD batch.",
+        "Wednesday 23 December 2026: final scheduled SRD batch.",
+        "The scheduled window has passed. If you are still waiting, check your individual result on the official SRD portal. Do not pay anyone who promises to release or speed up a grant payment."
       ]
     },
     {
@@ -223,11 +223,10 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "Collect on the second or third day after your pay date if you can. The first morning is always the busiest, and December queues are longer than usual.",
-        "Retail pay points inside supermarkets often move faster than standalone ATMs during the festive rush.",
-        "Bank transfers can take an extra working day between Christmas and New Year. Card collection at a till is more predictable.",
-        "You do not have to withdraw everything at once. Money left on your card or in your account stays there indefinitely.",
-        "Keep your card and PIN private, especially in crowded pay points. Never let a stranger 'help' you at an ATM."
+        "Check your balance through your bank or approved payment provider before travelling to collect cash.",
+        "You do not need to withdraw a grant on the first day it is released; follow your bank or payment provider’s rules for accessing funds.",
+        "Keep your card PIN, OTP and banking password private. Never let a stranger handle your card or help you enter your PIN.",
+        "Use official SASSA or payment-provider channels if a payment does not reflect. Do not pay an intermediary to release it."
       ]
     },
     {
@@ -239,7 +238,7 @@
     {
       "id": "holidays-p",
       "type": "paragraph",
-      "text": "SASSA announced that its offices will temporarily close nationwide from Monday 28 December 2026 and reopen on Monday 4 January 2027. The agency said the closure will not interrupt scheduled grant payments. If you need in-person help with an application, review, banking change or supporting documents, try to resolve it before 28 December or contact SASSA through its published support channels during the closure. The December payment dates are not moved by this office closure."
+      "text": "SASSA announced that its offices would close nationwide from Monday 28 December 2026 and are scheduled to reopen on Monday 4 January 2027. The agency said the closure would not interrupt scheduled grant payments. If you need in-person help with an application, review, banking change or supporting documents, plan for the reopening date and check SASSA’s official channels for any service updates during the closure. The office closure does not itself change the published payment schedule."
     },
     {
       "id": "scam-callout",
@@ -259,7 +258,7 @@
         },
         {
           "question": "When will SRD R370 be paid in December 2026?",
-          "answer": "The December 2026 SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026. SRD payments are separate from the permanent-grant schedule. Check the official SRD portal for your status and the payment date shown against your ID."
+          "answer": "The published December 2026 SRD R370 batch window was 21–23 December and has now passed. Check the official SRD portal for your individual result and follow any instruction shown there if payment has not reflected."
         },
         {
           "question": "What are the January 2027 SASSA payment dates?",

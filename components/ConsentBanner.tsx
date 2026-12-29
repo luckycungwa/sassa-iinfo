@@ -67,9 +67,9 @@ export default function ConsentBanner() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row md:items-center gap-4">
         <p className="text-sm text-body leading-relaxed flex-1">
           <span className="font-bold text-carbon">Your choice about ads.</span>{" "}
-          This site shows advertising through Google AdSense and measures visits anonymously. With your
-          permission, Google may use cookies to personalise those ads. You can say no and still read every
-          page. Details are in the{" "}
+          This site may use Google AdSense to display advertising and may measure visits with analytics. Optional
+          cookies may be used for advertising personalisation and measurement where enabled. You can choose
+          essential only and still read every page. Details are in the{" "}
           <Link href="/privacy" className="font-bold text-violet underline underline-offset-2">
             privacy policy
           </Link>
@@ -88,7 +88,7 @@ export default function ConsentBanner() {
             onClick={() => choose("granted")}
             className="px-4 py-2.5 rounded-lg bg-violet text-white text-xs font-bold hover:opacity-90 transition"
           >
-            Accept ads
+            Allow optional cookies
           </button>
         </div>
       </div>

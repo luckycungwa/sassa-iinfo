@@ -19,11 +19,11 @@ import { AD_SLOTS } from "@/lib/ads";
 function paymentFaqs(current: PaymentMonth, next?: PaymentMonth) {
   const currentQualifier = current.status === "provisional" ? "expected" : "confirmed";
   const faqs = [
-    { question: "When are SASSA grants paid each month?", answer: "Payment dates are staggered by grant type. Older Persons grants are usually paid first (around the 2nd to 4th), followed by Disability grants, then Children's grants. SRD R370 runs in a separate window from about the 24th to the 31st. The exact days move when a public holiday falls in the first week, so always check the month page." },
+    { question: "When are SASSA grants paid each month?", answer: "Payment dates are staggered by grant type. Older Persons grants are usually paid first (around the 2nd to 4th), followed by Disability grants, then Children's grants. SRD R370 payments follow a separate monthly batch process. Do not assume one fixed payment day; check the month page and your own result on the official SRD portal." },
     { question: `What are the ${current.label} SASSA payment dates?`, answer: `The ${currentQualifier} ${current.label} dates are: Older Persons on ${current.dates.olderPersons}, Disability on ${current.dates.disability}, Children's grants on ${current.dates.children}, and SRD R370 from ${current.dates.srd}. ${current.revisedOn ? `SASSA revised this schedule on ${isoToLong(current.revisedOn)}.` : "SASSA confirmed this schedule in advance."}` },
-    { question: "Do I need to withdraw my SASSA grant on the first day?", answer: "No. Your grant remains available in your account. You can withdraw any time after the pay date. Avoiding peak queues by collecting a few days later is recommended." },
-    { question: "How long does a SASSA bank transfer take?", answer: "Bank transfers typically reflect 1-3 business days after the official pay date. Plan your budget accordingly. If funds have not reflected after 5 business days, contact SASSA." },
-    { question: "What if I lose the Cash Send SMS from SASSA?", answer: "Contact SASSA at 0800 60 10 11 to request a resend. You can also visit a SASSA office with your ID for a replacement voucher." },
+    { question: "Do I need to withdraw my SASSA grant on the first day?", answer: "No. You do not have to collect cash on the first payment day. Check your balance through your bank or approved payment provider and follow its rules for accessing your funds." },
+    { question: "How long does a SASSA bank transfer take?", answer: "The date shown by SASSA is the release date; when funds become available can depend on the approved payment method and provider. Check with your bank or payment provider about a delay, and contact SASSA if your grant record or payment instruction needs attention." },
+    { question: "What if I lose the Cash Send SMS from SASSA?", answer: "Use the payment provider’s official support channel or contact SASSA through its published channels. Do not follow an unofficial SMS link or share an OTP, PIN or banking password." },
     { question: "Can SASSA payment dates change?", answer: "Yes, payment dates can shift due to public holidays, weekends, or special circumstances. Check the official schedule each month. SASSA usually announces changes in advance." },
     { question: "How do I check my SASSA payment date?", answer: "Check your own record on the SRD portal at srd.sassa.gov.za, or use the SASSA WhatsApp line at 082 046 8553. Your payment date is displayed alongside your approved status. This site cannot look up an individual record." },
   ];
@@ -45,7 +45,7 @@ export function generateMetadata(): Metadata {
   return pageMetadata({
     title: "SASSA Payment Dates 2026 & 2027: Full Monthly Schedule",
     description:
-      "The full SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised 2026 dates and the confirmed January to March 2027 dates.",
+      "The SASSA 2026–2027 payment calendar for Older Persons, Disability, Children’s and SRD R370 grants, with monthly dates and official updates.",
     path: "/payment-dates",
     absoluteTitle: true,
   });
@@ -59,7 +59,7 @@ export default function PaymentDatesPage() {
   const current = currentMonth ?? fallbackMonth;
   const faqs = paymentFaqs(current, nextMonth);
 
-  const pageSchema = webpageSchema("SASSA Payment Dates 2026 & 2027 — Full Monthly Schedule", "The full SASSA payment schedule for Older Persons, Disability, Children's and SRD R370 grants, including revised 2026 dates and the confirmed January to March 2027 dates.", "/payment-dates");
+  const pageSchema = webpageSchema("SASSA Payment Dates 2026 & 2027 — Full Monthly Schedule", "The SASSA 2026–2027 payment calendar for Older Persons, Disability, Children’s and SRD R370 grants, with monthly dates and official updates.", "/payment-dates");
   const breadcrumb = breadcrumbSchema([
     { name: "Home", url: "/" },
     { name: "Payment Dates", url: "/payment-dates" },

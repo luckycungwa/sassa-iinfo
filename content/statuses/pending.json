@@ -3,9 +3,9 @@
   "slug": "/status/pending",
   "classification": "status-meaning",
   "title": "Pending — What Does Pending Mean on SASSA Status Check?",
-  "description": "Your SASSA grant status shows 'Pending' — here's what it means, how long it lasts, and what you should do next.",
-  "lastUpdated": "2026-12-17",
-  "version": "1.5.0",
+  "description": "Your SASSA grant status shows Pending. Learn what the status means, why it may remain unchanged and what to do next.",
+  "lastUpdated": "2026-12-29",
+  "version": "1.6.0",
   "status": "published",
   "author": {
     "name": "Lucky Cungwa",
@@ -36,12 +36,12 @@
       "id": "hero",
       "type": "hero",
       "title": "Pending — What It Means for Your Grant",
-      "description": "Your SASSA status shows 'Pending' — your application has been received and is under review. Learn what the pending process involves, typical timeframes, and what you should and shouldn't do while waiting for a decision.",
+      "description": "Understand why your SASSA status may show Pending, what it does and does not mean, and the safe next steps while you wait.",
       "readingTime": "4 min read",
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-29",
       "cta": {
-        "text": "Check Your Status",
-        "href": "/status/pending"
+        "text": "How to check your status",
+        "href": "/guides/how-to-check-sassa-status"
       },
       "secondaryCta": {
         "text": "View Pending Guide",
@@ -65,10 +65,10 @@
       "statusName": "Pending",
       "explanation": "Your application is in the review queue. SASSA is verifying your personal details, means test information, and supporting documents against their records.",
       "whyItHappens": [
-        "SASSA receives thousands of applications daily",
-        "Additional verification may be needed for certain documents",
-        "Means test calculations take time to process",
-        "Manual review may be triggered for complex cases"
+        "SASSA may still need to verify information against its records",
+        "Eligibility checks may need to be completed before an outcome is displayed",
+        "A request for additional information or verification may still be outstanding",
+        "Some applications require further review before a decision is shown"
       ],
       "howLongItLasts": "There is no single processing time that applies to every SASSA grant or every SRD monthly assessment. The portal may remain on Pending while checks are outstanding. Use the official status service for the latest result and follow any specific instruction shown there.",
       "whatYouShouldDo": [
@@ -243,5 +243,5 @@
       "slug": "/guides/how-to-check-sassa-status"
     }
   ],
-  "lastReviewed": "2026-12-17"
+  "lastReviewed": "2026-12-29"
 }
