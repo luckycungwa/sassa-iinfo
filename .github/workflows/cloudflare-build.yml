@@ -50,7 +50,7 @@ jobs:
         run: node scripts/audit-built-metadata.mjs
 
       - name: Audit content freshness
-        run: npm run freshness
+        run: npm run freshness -- --strict
 
       - name: Start production server for full crawl
         run: |
@@ -63,6 +63,13 @@ jobs:
           done
           cat /tmp/sassagranthub-next.log
           exit 1
+
+      - name: Verify ads.txt publisher record and robots sitemap
+        run: |
+          expected='google.com, pub-8180440849942257, DIRECT, f08c47fec0942fa0'
+          actual="$(curl -fsS http://127.0.0.1:3000/ads.txt | tr -d '\r\n')"
+          test "$actual" = "$expected"
+          curl -fsS http://127.0.0.1:3000/robots.txt | grep -F 'Sitemap: https://www.sassagranthub.co.za/sitemap.xml'
 
       - name: Crawl sitemap pages and internal links
         run: node scripts/seo-audit.mjs http://127.0.0.1:3000

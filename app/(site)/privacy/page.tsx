@@ -60,10 +60,9 @@ export default function PrivacyPage() {
               decline optional cookies.
             </p>
             <p className="mt-2">
-              Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website
-              or other websites. Google&rsquo;s use of advertising cookies enables it and its partners to serve ads to you
-              based on your visit to this site and/or other sites on the Internet. You may opt out of personalised
-              advertising by visiting{" "}
+              When Google AdSense is enabled and ads are served, third-party vendors, including Google, may use cookies
+              or similar technologies to select and measure advertising based on your visits to this and other websites.
+              You may opt out of personalised advertising by visiting{" "}
               <a
                 href="https://www.google.com/settings/ads"
                 target="_blank"
