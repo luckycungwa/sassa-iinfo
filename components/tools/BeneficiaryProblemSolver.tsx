@@ -890,7 +890,7 @@ Generated privately on SassaGrantHub.co.za`;
                 {copied ? 'Action Plan Copied!' : 'Copy Action Plan'}
               </button>
             </div>
-            <h1 className="text-2xl font-black text-carbon tracking-tight">{activeProblem.title}</h1>
+            <h2 className="text-2xl font-black text-carbon tracking-tight">{activeProblem.title}</h2>
             <p className="text-sm text-ash mt-1 leading-relaxed">{activeProblem.shortSummary}</p>
           </div>
 
