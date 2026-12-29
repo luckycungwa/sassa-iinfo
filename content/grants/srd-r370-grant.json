@@ -4,8 +4,8 @@
   "classification": "grant-detail",
   "title": "Social Relief of Distress (SRD R370) Grant — Complete Guide",
   "description": "Complete guide to the SASSA SRD R370 Grant (formerly R350): eligibility, how to apply online or via WhatsApp, payment dates, status checks, appeals, and everything beneficiaries need to know.",
-  "lastUpdated": "2026-12-10",
-  "version": "2.2.0",
+  "lastUpdated": "2026-12-29",
+  "version": "2.3.0",
   "readingTime": "10 min read",
   "status": "published",
   "author": {
@@ -57,6 +57,10 @@
     {
       "label": "Newsday — November 2026 report on SRD and Basic Income Support",
       "url": "https://newsday.co.za/south-africa/33782/south-africa-getting-a-new-social-grant/"
+    },
+    {
+      "label": "African Insider — SASSA December 2026 SRD processing dates and official 14 December post",
+      "url": "https://www.africaninsider.com/business/sassa-reveals-when-beneficiaries-will-receive-their-december-r370-grants/"
     }
   ],
   "contentBlocks": [
@@ -66,7 +70,7 @@
       "title": "Social Relief of Distress (SRD R370) Grant",
       "description": "Complete guide to the SASSA SRD R370 Grant (formerly R350): eligibility, how to apply online or via WhatsApp, payment dates, status checks, appeals, and everything beneficiaries need to know.",
       "readingTime": "10 min read",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-29",
       "cta": {
         "label": "Check Your Status",
         "href": "/grants/srd-r370-grant/status-check"
@@ -80,8 +84,8 @@
       "id": "dec-2026-callout",
       "type": "callout",
       "intent": "info",
-      "title": "SRD payment dates for December 2026",
-      "text": "The December 2026 SRD R370 batches are paid from Monday 21 to Wednesday 23 December 2026. The grant stays at R370 for the month. Check your status on the official portal to see your own pay date, and read our SRD status check guide if your status looks wrong.",
+      "title": "December 2026 SRD processing window has passed",
+      "text": "SASSA announced that December 2026 SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December. The window has passed. If you are still waiting, check your individual result on the official portal. The grant amount remains R370 for December. Read our SRD status check guide if your result needs attention.",
       "links": [
         {
           "text": "SRD status check guide",
@@ -2217,5 +2221,6 @@
       "title": "SRD vs Other Grants",
       "slug": "/grants"
     }
-  ]
+  ],
+  "lastReviewed": "2026-12-29"
 }

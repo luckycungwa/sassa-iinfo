@@ -3,9 +3,9 @@
   "slug": "/grants/srd-r370-grant/status-check",
   "classification": "how-to-guide",
   "title": "SRD Status Check: How to Check Your SRD R370 Grant Status",
-  "description": "SRD status check guide for December 2026: check your SRD R370 status with your ID number, read each SASSA status, and see the 21-23 December payment dates.",
-  "lastUpdated": "2026-12-10",
-  "version": "1.1.0",
+  "description": "SRD status check guide: how to check your R370 grant status, understand pending, approved, declined and payment processing, and use official SASSA channels safely.",
+  "lastUpdated": "2026-12-29",
+  "version": "1.2.0",
   "status": "published",
   "author": {
     "name": "Lucky Cungwa",
@@ -14,7 +14,7 @@
   },
   "seo": {
     "metaTitle": "SRD Status Check: Check Your SRD R370 Status",
-    "metaDescription": "Do an SRD status check with your ID number. See what approved, pending, declined and payment processing mean, plus the SRD payment dates for December 2026.",
+    "metaDescription": "Check your SRD R370 status on the official SASSA portal. Understand pending, approved, declined and payment processing, and what to do next.",
     "keywords": [
       "SRD status check",
       "srd status check using id number",
@@ -32,9 +32,9 @@
       "id": "hero",
       "type": "hero",
       "title": "SRD Status Check — What Each Status Means",
-      "description": "Your SRD R370 grant status changes every month because SASSA re-evaluates eligibility monthly. This page explains each status, how to check with your ID number, and the December 2026 payment dates.",
+      "description": "Your SRD R370 grant status can change each month. Learn how to check the correct month, understand each result and follow the official next step.",
       "readingTime": "5 min read",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-29",
       "cta": {
         "text": "Check Your Status Now",
         "href": "https://srd.sassa.gov.za"
@@ -71,7 +71,7 @@
     {
       "id": "dec-2026-p",
       "type": "paragraph",
-      "text": "The December 2026 SRD R370 batches run from Monday 21 to Wednesday 23 December 2026. Check your status on the official portal from the week before. If your status shows approved, your payment is on the way. If it shows pending, SASSA is still checking your file and you do not need to apply again. Keep your bank details correct, because a failed bank verification delays the payment to a later batch."
+      "text": "SASSA announced that December 2026 SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December. That processing window has now passed. If you are still waiting, check December on the official portal for your individual result and follow any instruction shown there. An Approved status does not by itself confirm that funds have reached your account; check whether a pay date is displayed."
     },
     {
       "id": "id-check-h",
@@ -101,7 +101,7 @@
         },
         {
           "title": "Complete camera or eLife verification if prompted",
-          "description": "Some beneficiaries must do a quick face check. Allow camera access when the browser asks. The check is encrypted and is not stored on your phone."
+          "description": "Complete identity or eLife verification only when the official SRD portal prompts you. Never send a selfie, ID image or verification code to someone who contacts you on social media or WhatsApp."
         }
       ]
     },
@@ -130,17 +130,17 @@
         [
           "Pending",
           "Application is being verified",
-          "No action needed. Check again in 7-14 days."
+          "Check the correct month and any message or action request shown in the official portal. No decision date is guaranteed."
         ],
         [
           "Approved",
           "You qualify for payment",
-          "Wait for the December batch dates, 21-23 December 2026."
+          "Check whether a payment date is displayed for that month. Approval alone does not tell you when funds will be released."
         ],
         [
           "Payment Processing",
           "Funds are being transferred",
-          "Check your bank account or wait for SMS."
+          "Check the pay date and payment method shown in your official account. Contact your bank or provider about account-specific delays."
         ],
         [
           "Declined",
@@ -159,13 +159,13 @@
         ],
         [
           "Referred",
-          "Flagged for investigation",
-          "Contact SASSA Fraud Hotline."
+          "Application needs additional review",
+          "Follow the official portal instructions or contact SASSA through its published channels."
         ],
         [
           "Cancelled",
-          "Grant permanently stopped",
-          "Visit SASSA office to reinstate."
+          "Application or grant is marked as cancelled",
+          "Check the stated reason and contact SASSA to confirm whether a correction or reinstatement process is available."
         ],
         [
           "Application Complete",
@@ -194,15 +194,15 @@
         },
         {
           "question": "Can someone else check my status for me?",
-          "answer": "No. The system requires your ID number and the phone number registered to your application. OTP verification ensures only you can access your status."
+          "answer": "A trusted person can help you navigate the official portal, but you should keep control of your ID details, registered phone and OTP. Never share an OTP, PIN or password, even with someone offering to help."
         },
         {
           "question": "My status says 'No Application Found'. What do I do?",
-          "answer": "This means your ID is not registered in the SRD system. You may need to submit a new application, or there may be a system error. Try again later or contact SASSA."
+          "answer": "Check that you selected the correct SRD service and entered the details requested on the official portal correctly. A 'No Application Found' message does not, on its own, prove that you are permanently ineligible. If it continues, contact SASSA through its published channels before submitting another application."
         },
         {
           "question": "Can I check my status without a phone?",
-          "answer": "Yes. Visit your nearest SASSA office with your ID. A SASSA officer can look up your status and provide a printout."
+          "answer": "Online verification may require access to the phone number registered to your application. If you no longer have that number, use SASSA’s official process to update it or ask SASSA how to regain access. Do not use an unofficial person or service to receive your OTP."
         }
       ]
     },
@@ -251,5 +251,6 @@
       "title": "SRD Monthly Review",
       "slug": "/grants/srd-r370-grant/monthly-review"
     }
-  ]
+  ],
+  "lastReviewed": "2026-12-29"
 }

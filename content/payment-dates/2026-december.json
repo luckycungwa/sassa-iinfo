@@ -3,20 +3,20 @@
   "slug": "/payment-dates/2026-december",
   "classification": "payment-date",
   "title": "SASSA Payment Dates for December 2026 (Festive Season)",
-  "description": "December 2026 SASSA payment dates for permanent grants and the 21–23 December SRD window, with January 2027 dates and festive-season service information.",
+  "description": "December 2026 SASSA payment dates for permanent grants and the revised 22–23 December SRD window, with January 2027 dates and festive-season service information.",
   "lastUpdated": "2026-12-29",
   "lastReviewed": "2026-12-29",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "status": "published",
   "author": {
     "name": "Lucky Cungwa",
     "role": "Editor",
-    "credentials": "Dates checked against the Department of Social Development’s published 2026/2027 schedule and SASSA’s reported 30 November 2026 festive-season statement.",
+    "credentials": "Dates checked against the Department of Social Development’s published 2026/2027 schedule, SASSA’s 30 November festive-season statement and its 14 December SRD notice as reported by African Insider.",
     "verified": true
   },
   "seo": {
     "metaTitle": "SASSA December 2026 Payment Dates: Confirmed Schedule",
-    "metaDescription": "Confirmed December 2026 SASSA dates for permanent grants and the 21–23 December SRD window, plus January 2027 dates and office closure information.",
+    "metaDescription": "December 2026 SASSA dates: Older Persons 2 Dec, Disability 3 Dec, Children’s 4 Dec and SRD processing 22–23 Dec, plus January 2027 dates.",
     "keywords": [
       "sassa payment dates for december 2026",
       "sassa payment dates december 2026",
@@ -24,7 +24,7 @@
       "srd december 2026 payout",
       "sassa december 2026 payment dates",
       "srd payment dates december 2026",
-      "sassa srd dates 21 22 23 december 2026",
+      "sassa srd payment dates 22 23 december 2026",
       "sassa early december payment"
     ]
   },
@@ -33,7 +33,7 @@
       "id": "hero",
       "type": "hero",
       "title": "SASSA Payment Dates for December 2026: Confirmed",
-      "description": "December 2026 permanent-grant dates and the SRD batch window, with January 2027 dates for reference. The December payment windows have passed; check your own record for any outstanding payment.",
+      "description": "December 2026 permanent-grant dates and the revised SRD processing window, with January 2027 dates for reference. The December payment windows have passed; check your own record for any outstanding payment.",
       "readingTime": "7 min read",
       "lastUpdated": "2026-12-29",
       "cta": {
@@ -49,13 +49,13 @@
       "id": "provisional-callout",
       "type": "callout",
       "intent": "success",
-      "title": "Confirmed dates and the SRD batch window",
-      "text": "SASSA’s 2026/2027 payment schedule confirms the December dates for Older Persons, Disability and Children’s grants. The fourth-day date, 7 December, applies to beneficiaries notified about a grant review or verification. SRD R370 payments follow a separate batch schedule: the December batches run from Monday 21 to Wednesday 23 December 2026."
+      "title": "Confirmed permanent-grant dates and revised SRD window",
+      "text": "SASSA’s 2026/2027 payment schedule confirms the December dates for Older Persons, Disability and Children’s grants. The fourth-day date, 7 December, applies to beneficiaries notified about a grant review or verification. SASSA later announced that December SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December 2026. That window has now passed; check your individual result on the official SRD portal."
     },
     {
       "id": "intro",
       "type": "paragraph",
-      "text": "SASSA has confirmed the December 2026 permanent-grant schedule: Older Persons grants on Wednesday 2 December, Disability grants on Thursday 3 December and Children’s grants on Friday 4 December. Beneficiaries specifically notified about a review or verification should note the fourth-day arrangement on Monday 7 December. These dates are for the regular social grants. SRD R370 payments follow a separate batch schedule and are paid from 21 to 23 December 2026.",
+      "text": "SASSA confirmed the December 2026 permanent-grant schedule: Older Persons grants on Wednesday 2 December, Disability grants on Thursday 3 December and Children’s grants on Friday 4 December. Beneficiaries specifically notified about a review or verification should note the fourth-day arrangement on Monday 7 December. SASSA later announced that December SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December. These SRD processing dates are separate from the permanent-grant schedule.",
       "links": [
         {
           "text": "SRD R370 grant guide",
@@ -110,8 +110,8 @@
         ],
         [
           "Social Relief of Distress (SRD R370)",
-          "21-23 December 2026",
-          "21-23 Dec",
+          "22-23 December 2026",
+          "22-23 Dec",
           "Paid — batches complete"
         ]
       ]
@@ -120,12 +120,12 @@
       "id": "srd-december-heading",
       "type": "heading",
       "level": 2,
-      "text": "SRD R370 payment dates for December 2026: 21-23 December"
+      "text": "SRD R370 processing dates for December 2026: 22-23 December"
     },
     {
       "id": "srd-december-p",
       "type": "paragraph",
-      "text": "The published SRD R370 batch window for December 2026 was 21–23 December. That window has now passed. If your payment has not reflected, check the month and current outcome on the official SRD portal and follow the instructions shown there. Your individual result is more useful than a general batch window.",
+      "text": "SASSA announced via its official social-media channels on 14 December that December 2026 SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December. The processing window has now passed. If your payment has not reflected, check the month and current outcome on the official SRD portal and follow the instructions shown there. Your individual result is more useful than a general batch window.",
       "links": [
         {
           "text": "check your SRD R370 status",
@@ -142,9 +142,8 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "Monday 21 December 2026: first scheduled SRD batch.",
-        "Tuesday 22 December 2026: second scheduled SRD batch.",
-        "Wednesday 23 December 2026: final scheduled SRD batch.",
+        "Tuesday 22 December 2026: first scheduled SRD processing day.",
+        "Wednesday 23 December 2026: second scheduled SRD processing day.",
         "The scheduled window has passed. If you are still waiting, check your individual result on the official SRD portal. Do not pay anyone who promises to release or speed up a grant payment."
       ]
     },
@@ -205,7 +204,7 @@
     {
       "id": "early-p1",
       "type": "paragraph",
-      "text": "The regular Older Persons, Disability and Children’s grant dates were 2, 3 and 4 December. These are the published first-week dates, not a separate mid-December or Christmas bonus. SRD R370 payments are handled separately: the December batches are paid from 21 to 23 December 2026. Beneficiaries should use the official SRD portal for their individual payment information."
+      "text": "The regular Older Persons, Disability and Children’s grant dates were 2, 3 and 4 December. These are the published first-week dates, not a separate mid-December or Christmas bonus. SASSA announced that December SRD R370 processing would take place on 22 and 23 December. Beneficiaries should use the official SRD portal for their individual payment information."
     },
     {
       "id": "early-p2",
@@ -258,7 +257,7 @@
         },
         {
           "question": "When will SRD R370 be paid in December 2026?",
-          "answer": "The published December 2026 SRD R370 batch window was 21–23 December and has now passed. Check the official SRD portal for your individual result and follow any instruction shown there if payment has not reflected."
+          "answer": "SASSA announced that December 2026 SRD R370 processing would take place on Tuesday 22 and Wednesday 23 December. That window has passed. Check the official SRD portal for your individual result and follow any instruction shown there if payment has not reflected."
         },
         {
           "question": "What are the January 2027 SASSA payment dates?",
@@ -282,7 +281,7 @@
       "id": "sources-block",
       "type": "sources",
       "title": "Sources & verification",
-      "note": "Permanent-grant dates and the January 2027 cycle were checked against the Department of Social Development’s published 2026/2027 schedule. The fourth-day review dates and festive-season office closure were checked against SASSA’s reported 30 November 2026 statement. The SRD R370 batch window for December 2026 is 21-23 December. This page was last updated on 10 December 2026.",
+      "note": "Permanent-grant dates and the January 2027 cycle were checked against the Department of Social Development’s published 2026/2027 schedule. The fourth-day review dates and festive-season office closure were checked against SASSA’s reported 30 November 2026 statement. The revised SRD processing dates of 22 and 23 December were announced by SASSA on 14 December 2026, as reproduced by African Insider. The official SRD portal remains the source for each beneficiary’s individual pay date. This page was reviewed on 29 December 2026.",
       "sources": [
         {
           "label": "Department of Social Development — SASSA confirms 2026/2027 Social Grant Payment Schedule",
@@ -299,6 +298,10 @@
         {
           "label": "SASSA official website",
           "url": "https://www.sassa.gov.za"
+        },
+        {
+          "label": "African Insider — SASSA December 2026 SRD processing dates and official 14 December post",
+          "url": "https://www.africaninsider.com/business/sassa-reveals-when-beneficiaries-will-receive-their-december-r370-grants/"
         }
       ]
     },
