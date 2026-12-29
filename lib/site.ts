@@ -44,6 +44,9 @@ export const SITE_OPERATOR = "44Tag Studios";
 
 export const SITE_OPERATOR_URL = "https://44tagstudios.co.za";
 
+/** Confirmed AdSense publisher ID; allow hosting overrides but never emit an empty ads.txt. */
+export const ADSENSE_PUBLISHER_ID = (process.env.NEXT_PUBLIC_ADSENSE_ID || "ca-pub-8180440849942257").trim();
+
 /**
  * Publisher contact details, taken from the operator's own contact page
  * (44tagstudios.co.za/contact, checked 27 December 2026). No street address

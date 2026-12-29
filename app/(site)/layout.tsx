@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Image from "next/image";
-import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, SITE_TAGLINE, SITE_OPERATOR, SITE_OPERATOR_URL, OFFICIAL_LINKS } from "@/lib/site";
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION, SITE_TAGLINE, SITE_OPERATOR, SITE_OPERATOR_URL, OFFICIAL_LINKS, ADSENSE_PUBLISHER_ID } from "@/lib/site";
 import Script from 'next/script';
 import Link from 'next/link';
 import { Manrope, JetBrains_Mono } from 'next/font/google';
@@ -28,7 +28,7 @@ const jetbrains = JetBrains_Mono({
 
 const siteUrl = SITE_URL;
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
-const adsenseId = process.env.NEXT_PUBLIC_ADSENSE_ID;
+const adsenseId = ADSENSE_PUBLISHER_ID;
 
 export const metadata: Metadata = {
   title: {

@@ -1,4 +1,6 @@
-const configuredId = (process.env.NEXT_PUBLIC_ADSENSE_ID || "").trim();
+import { ADSENSE_PUBLISHER_ID } from "@/lib/site";
+
+const configuredId = ADSENSE_PUBLISHER_ID;
 
 function normalizePublisherId(id: string): string {
   const base = id.replace(/^ca-/, "");
